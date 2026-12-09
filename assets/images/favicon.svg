@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#14191F"/>
+  <!-- Custom geometric ARQ with uniform cap-height (y: 20..44) -->
+  <path d="M7,44 L14.5,20 L22,44" fill="none" stroke="#F6F5F0" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M26.5,44 L26.5,20 L33,20 C36.5,20 38,22.2 38,25.5 C38,28.8 36.2,31.2 33,31.2 L26.5,31.2 M33,31.2 L38.5,44" fill="none" stroke="#F6F5F0" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="49.5" cy="32" rx="7.2" ry="11.5" fill="none" stroke="#F6F5F0" stroke-width="3.8"/>
+  <!-- Unified seismic pulse: A crossbar -> spike -> diagonal Q tail -->
+  <polyline points="5,35 20,35 23,27.5 26.5,42.5 30.5,35 49.5,35 58.5,46.5" fill="none" stroke="#D9822B" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
