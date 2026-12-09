@@ -114,6 +114,7 @@ document.addEventListener('DOMContentLoaded', () => {
             "cert-title": "Lisensi, Sertifikasi & Publikasi",
             "pub-badge": "Publikasi Buku Terbit",
             "pub-title": "Prediksi Lintasan dan Laju Pusaran Siklon Tropis",
+            "pub-meta": "ISBN: 9789795304852 · Penerbit: Unhas Press (2023)",
             "pub-desc": "Buku kolaboratif (sebagai co-author) yang membahas tentang model pemodelan dan prediksi lintasan serta pergerakan siklon tropis menggunakan parameter meteorologi dan geofisika.",
             "pub-link": "Akses / Baca Buku",
             "cert-c3-title": "Diklat Pra POP (Pengawas Operasional Pertama)",
@@ -146,7 +147,7 @@ document.addEventListener('DOMContentLoaded', () => {
             "form-label-message": "Pesan Anda",
             "form-submit": "Kirim Pesan",
             "footer-copyright": "&copy; 2026 Ahmad Rianul Qauliah. All rights reserved.",
-            "footer-note": "Dibuat khusus untuk portofolio geofisika. Dihosting dengan cinta di GitHub Pages."
+            "footer-note": "Portofolio Geofisika & Analisis Spasial — Jakarta, Indonesia."
         },
         en: {
             "nav-home": "Home",
@@ -258,6 +259,7 @@ document.addEventListener('DOMContentLoaded', () => {
             "cert-title": "Licenses, Certifications & Publications",
             "pub-badge": "Published Book",
             "pub-title": "Prediksi Lintasan dan Laju Pusaran Siklon Tropis",
+            "pub-meta": "ISBN: 9789795304852 · Publisher: Unhas Press (2023)",
             "pub-desc": "Collaborative book (as co-author) discussing modeling and predicting tracks and speed of tropical cyclones using meteorological and geophysical parameters.",
             "pub-link": "Access / Read Book",
             "cert-c3-title": "Pre-POP Training (First Line Operational Supervisor)",
@@ -290,7 +292,7 @@ document.addEventListener('DOMContentLoaded', () => {
             "form-label-message": "Your Message",
             "form-submit": "Send Message",
             "footer-copyright": "&copy; 2026 Ahmad Rianul Qauliah. All rights reserved.",
-            "footer-note": "Specifically made for geophysics portfolio. Hosted with love on GitHub Pages."
+            "footer-note": "Geophysics & Spatial Analysis Portfolio — Jakarta, Indonesia."
         }
     };
 
@@ -360,29 +362,33 @@ document.addEventListener('DOMContentLoaded', () => {
     const themeToggleBtn = document.getElementById('theme-toggle');
     const themeIcon = themeToggleBtn ? themeToggleBtn.querySelector('i') : null;
     
-    // Check local storage for theme preference
-    const currentTheme = paramTheme || localStorage.getItem('theme') || 'dark';
-    if (themeToggleBtn && themeIcon) {
-        if (currentTheme === 'light') {
+    // Check local storage for theme preference (default: light editorial theme)
+    const applyTheme = (theme) => {
+        if (theme === 'dark') {
+            document.body.classList.remove('light-theme');
+            document.body.classList.add('dark-theme');
+            if (themeIcon) {
+                themeIcon.classList.remove('fa-moon');
+                themeIcon.classList.add('fa-sun');
+            }
+        } else {
             document.body.classList.remove('dark-theme');
             document.body.classList.add('light-theme');
-            themeIcon.classList.replace('fa-moon', 'fa-sun');
-        } else {
-            document.body.classList.add('dark-theme');
-            document.body.classList.remove('light-theme');
-            themeIcon.classList.replace('fa-sun', 'fa-moon');
-        }
-
-        themeToggleBtn.addEventListener('click', () => {
-            if (document.body.classList.contains('dark-theme')) {
-                document.body.classList.replace('dark-theme', 'light-theme');
-                themeIcon.classList.replace('fa-moon', 'fa-sun');
-                localStorage.setItem('theme', 'light');
-            } else {
-                document.body.classList.replace('light-theme', 'dark-theme');
-                themeIcon.classList.replace('fa-sun', 'fa-moon');
-                localStorage.setItem('theme', 'dark');
+            if (themeIcon) {
+                themeIcon.classList.remove('fa-sun');
+                themeIcon.classList.add('fa-moon');
             }
+        }
+    };
+
+    const currentTheme = paramTheme || localStorage.getItem('portfolio-theme-v2') || 'light';
+    applyTheme(currentTheme);
+
+    if (themeToggleBtn) {
+        themeToggleBtn.addEventListener('click', () => {
+            const nextTheme = document.body.classList.contains('dark-theme') ? 'light' : 'dark';
+            applyTheme(nextTheme);
+            localStorage.setItem('portfolio-theme-v2', nextTheme);
         });
     }
 
@@ -441,45 +447,38 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     // ==========================================
-    // 4. ACTIVE LINK ON SCROLL (INTERSECTION OBSERVER)
+    // 4. ACTIVE LINK ON SCROLL (PRECISE SCROLLSPY)
     // ==========================================
     const sections = document.querySelectorAll('section');
     const navLinks = document.querySelectorAll('.nav-link');
     const mNavLinks = document.querySelectorAll('.mobile-nav-link');
 
-    const observerOptions = {
-        root: null,
-        rootMargin: '-20% 0px -60% 0px', // trigger when section covers middle portion of screen
-        threshold: 0
-    };
+    const updateActiveNav = () => {
+        const scrollPos = window.scrollY + 160;
+        let activeId = sections[0] ? sections[0].getAttribute('id') : '';
 
-    const sectionObserver = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                const activeId = entry.target.getAttribute('id');
-                
-                // Desktop Link update
-                navLinks.forEach(link => {
-                    link.classList.remove('active');
-                    if (link.getAttribute('href') === `#${activeId}`) {
-                        link.classList.add('active');
-                    }
-                });
-
-                // Mobile Link update
-                mNavLinks.forEach(link => {
-                    link.classList.remove('active');
-                    if (link.getAttribute('href') === `#${activeId}`) {
-                        link.classList.add('active');
-                    }
-                });
+        sections.forEach(section => {
+            if (scrollPos >= section.offsetTop) {
+                activeId = section.getAttribute('id');
             }
         });
-    }, observerOptions);
 
-    sections.forEach(section => {
-        sectionObserver.observe(section);
-    });
+        // If scrolled to the very bottom, highlight the last section (contact)
+        if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 20 && sections.length > 0) {
+            activeId = sections[sections.length - 1].getAttribute('id');
+        }
+
+        navLinks.forEach(link => {
+            link.classList.toggle('active', link.getAttribute('href') === `#${activeId}`);
+        });
+
+        mNavLinks.forEach(link => {
+            link.classList.toggle('active', link.getAttribute('href') === `#${activeId}`);
+        });
+    };
+
+    window.addEventListener('scroll', updateActiveNav, { passive: true });
+    updateActiveNav();
 
     // ==========================================
     // 5. TIMELINE FILTERING LOGIC
@@ -499,20 +498,20 @@ document.addEventListener('DOMContentLoaded', () => {
                 const itemCategory = item.getAttribute('data-category');
                 
                 if (filterValue === 'all' || itemCategory === filterValue) {
-                    // Show item
-                    item.style.display = 'block';
+                    // Show item (restore CSS grid display)
+                    item.style.display = '';
                     // Retrigger simple entrance animation
                     setTimeout(() => {
                         item.style.opacity = '1';
-                        item.style.transform = 'scale(1)';
-                    }, 50);
+                        item.style.transform = 'translateY(0)';
+                    }, 30);
                 } else {
                     // Hide item
                     item.style.opacity = '0';
-                    item.style.transform = 'scale(0.95)';
+                    item.style.transform = 'translateY(6px)';
                     setTimeout(() => {
                         item.style.display = 'none';
-                    }, 300); // match transitional styling duration
+                    }, 250);
                 }
             });
         });

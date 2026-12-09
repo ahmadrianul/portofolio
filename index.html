@@ -7,22 +7,22 @@
     <meta name="author" content="Ahmad Rianul Qauliah">
     <meta name="keywords" content="Geofisika, Geophysics, Unhas, Ahmad Rianul Qauliah, Petrofisika, Seismologi, GIS, ArcGIS, QGIS, Oil and Gas, Indonesia">
     <title>Ahmad Rianul Qauliah | Geophysics</title>
-    
-    <!-- Google Fonts -->
+
+    <!-- Google Fonts: Plus Jakarta Sans + JetBrains Mono -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    
-    <!-- FontAwesome for Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- FontAwesome for Minimal UI Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
+
     <!-- Favicon -->
     <link rel="icon" type="image/png" href="assets/images/logo.png">
-    
+
     <!-- Custom CSS -->
-    <link rel="stylesheet" href="style.css?v=20261019">
+    <link rel="stylesheet" href="style.css?v=20261209">
 </head>
-<body class="dark-theme">
+<body class="light-theme">
 
     <!-- Scroll Progress Indicator -->
     <div id="scroll-progress"></div>
@@ -30,11 +30,12 @@
     <!-- Header / Navigation -->
     <header id="main-header">
         <div class="container nav-container">
-            <a href="#hero" class="logo">
-                <span class="logo-accent">&lt;</span>ARQ<span class="logo-accent">/&gt;</span>
+            <a href="#hero" class="brand-mark" aria-label="Ahmad Rianul Qauliah Home">
+                <span class="brand-monogram">ARQ</span>
+                <span class="brand-sub">Geophysics</span>
             </a>
-            
-            <nav id="nav-menu">
+
+            <nav id="nav-menu" aria-label="Primary Navigation">
                 <ul>
                     <li><a href="#hero" class="nav-link active" data-lang="nav-home">Home</a></li>
                     <li><a href="#about" class="nav-link" data-lang="nav-about">Tentang</a></li>
@@ -44,12 +45,12 @@
                     <li><a href="#contact" class="nav-link" data-lang="nav-contact">Kontak</a></li>
                 </ul>
             </nav>
-            
+
             <div class="nav-actions">
-                <button id="theme-toggle" aria-label="Toggle Light/Dark Theme">
+                <button id="theme-toggle" aria-label="Toggle Light/Dark Theme" title="Toggle Theme">
                     <i class="fas fa-moon"></i>
                 </button>
-                <button id="lang-toggle" aria-label="Toggle Language" class="lang-btn">
+                <button id="lang-toggle" aria-label="Toggle Language" class="lang-btn" title="Switch Language">
                     <span id="lang-label">ID</span>
                 </button>
                 <button id="mobile-menu-btn" class="hamburger" aria-label="Open menu">
@@ -76,98 +77,122 @@
     <main>
         <!-- Hero Section -->
         <section id="hero" class="hero-section">
-            <div class="wave-bg">
-                <!-- Seismogram waves SVG animation background -->
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320" preserveAspectRatio="none" class="wave-svg">
-                    <path fill="var(--wave-color-1)" fill-opacity="0.08" d="M0,96L48,112C96,128,192,160,288,186.7C384,213,480,235,576,218.7C672,203,768,149,864,133.3C960,117,1056,139,1152,138.7C1248,139,1344,117,1392,106.7L1440,96L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path>
-                    <path fill="var(--wave-color-2)" fill-opacity="0.05" d="M0,160L48,149.3C96,139,192,117,288,128C384,139,480,181,576,197.3C672,213,768,203,864,186.7C960,171,1056,149,1152,149.3C1248,149,1344,171,1392,181.3L1440,192L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path>
-                </svg>
-            </div>
-            
-            <div class="container hero-container grid">
+            <div class="topo-bg" aria-hidden="true"></div>
+            <!-- Subtle Topographic Contour Lines -->
+            <svg class="topo-svg" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M80,290 C110,160 240,80 370,115 C500,150 560,260 520,380 C480,500 330,545 215,495 C100,445 50,420 80,290 Z"/>
+                <path d="M125,295 C150,190 255,125 360,155 C465,185 510,275 478,370 C446,465 325,500 232,458 C139,416 100,400 125,295 Z"/>
+                <path d="M170,300 C190,220 270,170 350,195 C430,220 462,290 436,360 C410,430 320,455 250,422 C180,389 150,380 170,300 Z"/>
+                <path d="M215,305 C230,250 285,215 340,235 C395,255 415,305 395,350 C375,395 315,412 268,388 C221,364 200,360 215,305 Z"/>
+                <path d="M260,310 C270,280 300,260 330,274 C360,288 370,315 356,340 C342,365 310,372 285,356 C260,340 250,340 260,310 Z"/>
+            </svg>
+
+            <div class="container hero-container">
                 <div class="hero-content">
+                    <div class="hero-eyebrow animate-reveal">
+                        <span class="status-dot"></span>
+                        <span>B.SC. GEOPHYSICS · JAKARTA, ID</span>
+                    </div>
+
                     <span class="hero-greeting animate-reveal" data-lang="hero-greeting">Halo, saya</span>
                     <h1 class="hero-name animate-reveal">Ahmad Rianul Qauliah</h1>
                     <h2 class="hero-title animate-reveal" data-lang="hero-title">Geofisika</h2>
+
                     <p class="hero-desc animate-reveal" data-lang="hero-desc">
                         Lulusan Baru Geofisika Universitas Hasanuddin dengan fondasi akademik yang kuat dalam interpretasi data bawah permukaan, manajemen data spasial, dan analisis mitigasi resiko. Saat ini, secara aktif mencari peluang profesional di berbagai sektor, termasuk operasional teknis, pemetaan geospasial, industri energi, maupun manajemen risiko lingkungan, di mana dapat mengaplikasikan keahlian analisis dan eksekusi lapangan untuk mencapai tujuan strategis.
                     </p>
-                    
+
                     <div class="hero-cta animate-reveal">
                         <a href="#contact" class="btn btn-primary" data-lang="hero-cta-contact">Hubungi Saya <i class="fas fa-paper-plane"></i></a>
                         <a href="#experience" class="btn btn-outline" data-lang="hero-cta-projects">Lihat Proyek <i class="fas fa-arrow-down"></i></a>
                     </div>
-                </div>
-                
-                <div class="hero-visual animate-reveal">
-                    <div class="photo-frame">
-                        <img src="assets/images/Profile.png" alt="Ahmad Rianul Qauliah" class="profile-photo">
-                    </div>
-                    <!-- Subsurface Visual Card -->
-                    <div class="subsurface-card glass-panel">
-                        <div class="card-icon"><i class="fas fa-layer-group"></i></div>
-                        <div class="card-text">
-                            <h4 data-lang="visual-inversi">Inversi</h4>
-                            <p data-lang="visual-subsurface">Model Bawah Permukaan</p>
+
+                    <div class="hero-meta-strip animate-reveal">
+                        <div class="hero-meta-item">
+                            <span class="hero-meta-label">Alma Mater</span>
+                            <span class="hero-meta-value">Universitas Hasanuddin</span>
+                        </div>
+                        <div class="hero-meta-item">
+                            <span class="hero-meta-label">Core Domain</span>
+                            <span class="hero-meta-value">Subsurface · GIS · Risk Engineering</span>
+                        </div>
+                        <div class="hero-meta-item">
+                            <span class="hero-meta-label">GPA</span>
+                            <span class="hero-meta-value mono">3.75 / 4.00</span>
                         </div>
                     </div>
-                    <div class="seismic-card glass-panel">
-                        <div class="card-icon"><i class="fas fa-wave-square"></i></div>
-                        <div class="card-text">
-                            <h4 data-lang="visual-analisis">Analisis</h4>
-                            <p data-lang="visual-data">Data Geofisika, Geologi & Spatial</p>
+                </div>
+
+                <div class="hero-visual animate-reveal">
+                    <div class="portrait-plate">
+                        <div class="photo-frame">
+                            <img src="assets/images/Profile.png" alt="Ahmad Rianul Qauliah" class="profile-photo">
+                        </div>
+                        <div class="plate-caption">
+                            <span class="plate-caption-strong">FIG. 01 — PROFILE</span>
+                            <span>6.2088° S, 106.8456° E</span>
+                        </div>
+                        <div class="plate-focus-tags">
+                            <div class="plate-focus-item">
+                                <h4 data-lang="visual-inversi">Inversi</h4>
+                                <p data-lang="visual-subsurface">Model Bawah Permukaan</p>
+                            </div>
+                            <div class="plate-focus-item">
+                                <h4 data-lang="visual-analisis">Analisis</h4>
+                                <p data-lang="visual-data">Data Geofisika, Geologi &amp; Spatial</p>
+                            </div>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
- 
+
         <!-- About Section -->
         <section id="about" class="about-section section-padding">
             <div class="container">
-                <div class="section-title-wrapper text-center">
+                <div class="section-header">
+                    <span class="section-kicker">01 / Profile &amp; Education</span>
                     <h2 class="section-title" data-lang="about-title">Tentang Saya</h2>
-                    <div class="section-title-line"></div>
                 </div>
-                
-                <div class="about-grid grid">
+
+                <div class="about-grid">
                     <div class="about-info">
-                        <h3 data-lang="about-profile">Profil</h3>
+                        <h3 class="subsection-label" data-lang="about-profile">Profil</h3>
                         <p class="about-text" data-lang="about-profile-desc-1">
                             Freshgraduate Geofisika dengan dedikasi tinggi pada eksplorasi bawah permukaan dan analisis risiko mitigasi. Memiliki keahlian teknis dalam mengoperasikan beberapa instrumen geofisika seperti mikrotremor, Ground Penetrating Radar (GPR), dan seismik, serta berpengalaman dalam melakukan interpretasi data bawah permukaan untuk berbagai proyek kampus.
                         </p>
                         <p class="about-text" data-lang="about-profile-desc-2">
                             Selain keahlian instrumen geofisika, memiliki pengalaman lapangan sebagai asisten lapangan, bertanggung jawab atas akuisisi data spasial dari Total Station dan Drone untuk pemetaan. Saat ini secara aktif mencari peluang profesional di industri tambang, energi, maupun mitigasi bencana yang menantang kemampuan dan pengalaman yang lebih luas.
                         </p>
-                        
-                        <!-- Mini Highlights Grid -->
-                        <div class="highlights-grid grid">
+
+                        <!-- Architectural Metrics Strip -->
+                        <div class="highlights-strip">
                             <div class="highlight-item">
                                 <span class="highlight-number">3.75</span>
                                 <span class="highlight-label" data-lang="about-edu-gpa">GPA (IPK)</span>
                             </div>
                             <div class="highlight-item">
                                 <span class="highlight-number">7+</span>
-                                <span class="highlight-label" data-lang="about-highlights-cert">Lisensi & Sertifikasi Relevan</span>
+                                <span class="highlight-label" data-lang="about-highlights-cert">Lisensi &amp; Sertifikasi Relevan</span>
                             </div>
                             <div class="highlight-item">
                                 <span class="highlight-number">5+</span>
-                                <span class="highlight-label" data-lang="about-highlights-assistant">Asisten Praktikum & Riset</span>
+                                <span class="highlight-label" data-lang="about-highlights-assistant">Asisten Praktikum &amp; Riset</span>
                             </div>
                             <div class="highlight-item">
-                                <span class="highlight-number">1</span>
+                                <span class="highlight-number">01</span>
                                 <span class="highlight-label" data-lang="about-highlights-book">Buku Terbit (Co-Author)</span>
                             </div>
                         </div>
                     </div>
-                    
+
                     <div class="about-education">
-                        <h3 data-lang="about-education">Pendidikan</h3>
-                        <div class="education-card glass-panel">
+                        <h3 class="subsection-label" data-lang="about-education">Pendidikan</h3>
+                        <div class="education-card surface-card">
                             <div class="edu-header">
                                 <div class="edu-meta">
                                     <span class="edu-tag" data-lang="about-edu-tag">Universitas</span>
-                                    <span class="edu-date"><i class="far fa-calendar-alt"></i> 2026</span>
+                                    <span class="edu-date">2026</span>
                                 </div>
                                 <h4>Universitas Hasanuddin</h4>
                                 <p class="edu-degree" data-lang="about-edu-degree">Sarjana Geofisika | GPA: 3,75</p>
@@ -181,19 +206,22 @@
                 </div>
             </div>
         </section>
- 
+
         <!-- Skills Section -->
         <section id="skills" class="skills-section section-padding bg-alt">
             <div class="container">
-                <div class="section-title-wrapper text-center">
-                    <h2 class="section-title" data-lang="skills-title">Keahlian & Kompetensi</h2>
-                    <div class="section-title-line"></div>
+                <div class="section-header">
+                    <span class="section-kicker">02 / Technical Matrix</span>
+                    <h2 class="section-title" data-lang="skills-title">Keahlian &amp; Kompetensi</h2>
                 </div>
-                
-                <div class="skills-container grid">
+
+                <div class="skills-container">
                     <!-- Technical Skills -->
-                    <div class="skills-category glass-panel">
-                        <h3><i class="fas fa-laptop-code"></i> <span data-lang="skills-tech">Keahlian Teknis</span></h3>
+                    <div class="skills-category surface-card">
+                        <div class="skills-cat-header">
+                            <h3><i class="fas fa-layer-group"></i> <span data-lang="skills-tech">Keahlian Teknis</span></h3>
+                            <span class="skills-cat-index">01</span>
+                        </div>
                         <div class="skills-grid">
                             <div class="skill-tag">Geophysical Field Acquisition</div>
                             <div class="skill-tag">Microtremor (SPAC/HVSR)</div>
@@ -202,11 +230,11 @@
                             <div class="skill-tag">Seismic Interpretation</div>
                             <div class="skill-tag">Waveform Analysis</div>
                             <div class="skill-tag">Subsurface Data Analysis</div>
-                            <div class="skill-tag">GIS & Spatial Analysis</div>
+                            <div class="skill-tag">GIS &amp; Spatial Analysis</div>
                             <div class="skill-tag">Drone Photogrammetry</div>
                             <div class="skill-tag">DEM/DTM Generation</div>
                             <div class="skill-tag">Topographic Survey</div>
-                            <div class="skill-tag">Data Analysis & QA/QC</div>
+                            <div class="skill-tag">Data Analysis &amp; QA/QC</div>
                             <div class="skill-tag">Data Visualization</div>
                             <div class="skill-tag">Database Management</div>
                             <div class="skill-tag">Microsoft Office</div>
@@ -216,90 +244,76 @@
                             <div class="skill-tag">HSE Awareness</div>
                         </div>
                     </div>
-                    
+
                     <!-- Software & Tools -->
-                    <div class="skills-category glass-panel">
-                        <h3><i class="fas fa-tools"></i> <span data-lang="skills-software">Software & Perangkat Lunak</span></h3>
+                    <div class="skills-category surface-card">
+                        <div class="skills-cat-header">
+                            <h3><i class="fas fa-terminal"></i> <span data-lang="skills-software">Software &amp; Perangkat Lunak</span></h3>
+                            <span class="skills-cat-index">02</span>
+                        </div>
                         <div class="software-grid">
                             <div class="software-card">
-                                <div class="software-logo-icon">
-                                    <i class="fab fa-python"></i>
-                                </div>
+                                <div class="software-logo-icon"><i class="fab fa-python"></i></div>
                                 <span class="software-name">Python</span>
                             </div>
                             <div class="software-card">
-                                <div class="software-logo-icon">
-                                    <i class="fas fa-globe-asia"></i>
-                                </div>
-                                <span class="software-name">ArcGIS & QGIS</span>
+                                <div class="software-logo-icon"><i class="fas fa-globe-asia"></i></div>
+                                <span class="software-name">ArcGIS &amp; QGIS</span>
                             </div>
                             <div class="software-card">
-                                <div class="software-logo-icon">
-                                    <i class="fas fa-map-marked-alt"></i>
-                                </div>
-                                <span class="software-name">Agisoft Metashape & Surfer</span>
+                                <div class="software-logo-icon"><i class="fas fa-map-marked-alt"></i></div>
+                                <span class="software-name">Agisoft Metashape &amp; Surfer</span>
                             </div>
                             <div class="software-card">
-                                <div class="software-logo-icon">
-                                    <i class="fas fa-layer-group"></i>
-                                </div>
-                                <span class="software-name">Oasis Montaj & Res2Dinv / Res3Dinv</span>
+                                <div class="software-logo-icon"><i class="fas fa-layer-group"></i></div>
+                                <span class="software-name">Oasis Montaj &amp; Res2Dinv / Res3Dinv</span>
                             </div>
                             <div class="software-card">
-                                <div class="software-logo-icon">
-                                    <i class="fas fa-wave-square"></i>
-                                </div>
-                                <span class="software-name">Geopsy & Plotreva / Pickwin</span>
+                                <div class="software-logo-icon"><i class="fas fa-wave-square"></i></div>
+                                <span class="software-name">Geopsy &amp; Plotreva / Pickwin</span>
                             </div>
                             <div class="software-card">
-                                <div class="software-logo-icon">
-                                    <i class="fas fa-compass"></i>
-                                </div>
-                                <span class="software-name">Global Mapper & Sas Planet</span>
+                                <div class="software-logo-icon"><i class="fas fa-compass"></i></div>
+                                <span class="software-name">Global Mapper &amp; Sas Planet</span>
                             </div>
                             <div class="software-card">
-                                <div class="software-logo-icon">
-                                    <i class="fas fa-oil-can"></i>
-                                </div>
+                                <div class="software-logo-icon"><i class="fas fa-oil-can"></i></div>
                                 <span class="software-name">Interactive Petrophysics</span>
                             </div>
                             <div class="software-card">
-                                <div class="software-logo-icon">
-                                    <i class="fas fa-file-alt"></i>
-                                </div>
+                                <div class="software-logo-icon"><i class="fas fa-file-alt"></i></div>
                                 <span class="software-name">Microsoft Office</span>
                             </div>
                             <div class="software-card">
-                                <div class="software-logo-icon">
-                                    <i class="fab fa-github"></i>
-                                </div>
-                                <span class="software-name">GitHub & Antigravity</span>
+                                <div class="software-logo-icon"><i class="fab fa-github"></i></div>
+                                <span class="software-name">GitHub &amp; Antigravity</span>
                             </div>
                             <div class="software-card">
-                                <div class="software-logo-icon">
-                                    <i class="fas fa-palette"></i>
-                                </div>
+                                <div class="software-logo-icon"><i class="fas fa-palette"></i></div>
                                 <span class="software-name">Canva</span>
                             </div>
                         </div>
                     </div>
 
                     <!-- Soft Skills & Languages -->
-                    <div class="skills-category glass-panel">
-                        <h3><i class="fas fa-user-cog"></i> <span data-lang="skills-soft">Soft Skills & Bahasa</span></h3>
+                    <div class="skills-category surface-card">
+                        <div class="skills-cat-header">
+                            <h3><i class="fas fa-sliders-h"></i> <span data-lang="skills-soft">Soft Skills &amp; Bahasa</span></h3>
+                            <span class="skills-cat-index">03</span>
+                        </div>
                         <div class="skills-row">
                             <div>
-                                <h4 data-lang="about-character">Karakter Kerja</h4>
+                                <h4 class="skills-subhead" data-lang="about-character">Karakter Kerja</h4>
                                 <ul class="bullet-list">
-                                    <li><i class="fas fa-brain text-accent"></i> Analytical & Critical Thinking</li>
-                                    <li><i class="fas fa-search text-accent"></i> Problem Solving</li>
-                                    <li><i class="fas fa-chart-line text-accent"></i> Data-Driven Decision Making</li>
-                                    <li><i class="fas fa-sync text-accent"></i> Adaptability & Learning Agility</li>
-                                    <li><i class="fas fa-users text-accent"></i> Collaboration & Leadership</li>
+                                    <li>Analytical &amp; Critical Thinking</li>
+                                    <li>Problem Solving</li>
+                                    <li>Data-Driven Decision Making</li>
+                                    <li>Adaptability &amp; Learning Agility</li>
+                                    <li>Collaboration &amp; Leadership</li>
                                 </ul>
                             </div>
                             <div>
-                                <h4 data-lang="about-lang">Bahasa</h4>
+                                <h4 class="skills-subhead" data-lang="about-lang">Bahasa</h4>
                                 <div class="language-card">
                                     <div class="lang-item">
                                         <span data-lang="lang-name-id">Bahasa Indonesia</span>
@@ -320,29 +334,31 @@
         <!-- Experience & Projects Section -->
         <section id="experience" class="timeline-section section-padding">
             <div class="container">
-                <div class="section-title-wrapper text-center">
-                    <h2 class="section-title" data-lang="exp-title">Pengalaman & Proyek Akademik</h2>
-                    <div class="section-title-line"></div>
+                <div class="section-header">
+                    <span class="section-kicker">03 / Experience &amp; Field Record</span>
+                    <h2 class="section-title" data-lang="exp-title">Pengalaman &amp; Proyek Akademik</h2>
                 </div>
-                
+
                 <!-- Filter Controls -->
                 <div class="timeline-filters">
                     <button class="filter-btn active" data-filter="all" data-lang="filter-all">Semua</button>
-                    <button class="filter-btn" data-filter="project" data-lang="filter-project">Proyek & Riset</button>
-                    <button class="filter-btn" data-filter="fieldwork" data-lang="filter-fieldwork">Pekerjaan Lapangan & Asisten</button>
+                    <button class="filter-btn" data-filter="project" data-lang="filter-project">Proyek &amp; Riset</button>
+                    <button class="filter-btn" data-filter="fieldwork" data-lang="filter-fieldwork">Pekerjaan Lapangan &amp; Asisten</button>
                     <button class="filter-btn" data-filter="org" data-lang="filter-org">Organisasi</button>
                 </div>
-                
+
                 <div class="timeline-container">
-                    
+
                     <!-- Timeline Item 12: Risk Engineering Intern -->
                     <div class="timeline-item" data-category="fieldwork">
-                        <div class="timeline-badge"><i class="fas fa-shield-alt"></i></div>
-                        <div class="timeline-content glass-panel">
+                        <div class="timeline-rail">
+                            <span class="timeline-date" data-lang="t12-date">Agustus 2026 - Sekarang</span>
+                            <span class="timeline-cat-pill">Fieldwork &amp; Risk</span>
+                        </div>
+                        <div class="timeline-content surface-card">
                             <div class="timeline-header">
-                                <span class="timeline-date" data-lang="t12-date">Agustus 2026 - Sekarang</span>
                                 <h3 data-lang="t12-title">Intern Risk Engineering</h3>
-                                <h4 class="company-name">PT. Asuransi Jasa Indonesia <span class="company-location" style="font-weight: normal; opacity: 0.8; font-size: 0.85rem;">| Jakarta, Indonesia</span></h4>
+                                <h4 class="company-name">PT. Asuransi Jasa Indonesia <span class="company-location">· Jakarta, Indonesia</span></h4>
                             </div>
                             <div class="timeline-body">
                                 <ul class="timeline-list">
@@ -358,12 +374,14 @@
 
                     <!-- Timeline Item 13: GMB Mentee -->
                     <div class="timeline-item" data-category="fieldwork">
-                        <div class="timeline-badge"><i class="fas fa-user-tie"></i></div>
-                        <div class="timeline-content glass-panel">
+                        <div class="timeline-rail">
+                            <span class="timeline-date" data-lang="t13-date">Juni 2026 - Agustus 2026</span>
+                            <span class="timeline-cat-pill">Mining Mentorship</span>
+                        </div>
+                        <div class="timeline-content surface-card">
                             <div class="timeline-header">
-                                <span class="timeline-date" data-lang="t13-date">Juni 2026 - Agustus 2026</span>
                                 <h3 data-lang="t13-title">Kaderisasi Pertambangan (Mining Preparation Mentee)</h3>
-                                <h4 class="company-name">PT Geo Mining Berkah (GMB) <span class="company-location" style="font-weight: normal; opacity: 0.8; font-size: 0.85rem;">| Jakarta Selatan (Remote)</span></h4>
+                                <h4 class="company-name">PT Geo Mining Berkah (GMB) <span class="company-location">· Jakarta Selatan (Remote)</span></h4>
                             </div>
                             <div class="timeline-body">
                                 <ul class="timeline-list">
@@ -377,16 +395,18 @@
 
                     <!-- Timeline Item 1: SPAC-ARQ Streamlit App -->
                     <div class="timeline-item" data-category="project">
-                        <div class="timeline-badge"><i class="fas fa-rocket"></i></div>
-                        <div class="timeline-content glass-panel">
+                        <div class="timeline-rail">
+                            <span class="timeline-date">Juni 2026</span>
+                            <span class="timeline-cat-pill">Software &amp; Research</span>
+                        </div>
+                        <div class="timeline-content surface-card">
                             <div class="timeline-header">
-                                <span class="timeline-date">Juni 2026</span>
                                 <h3 data-lang="t1-title">Aplikasi Web Interaktif</h3>
                                 <h4 class="company-name">SPAC-ARQ Processing Tool (Streamlit)</h4>
                             </div>
                             <div class="timeline-body has-media">
                                 <div class="timeline-text-col">
-                                    <p class="timeline-desc" style="margin-bottom: 1.2rem; color: var(--text-secondary); line-height: 1.6; font-size: 0.95rem;" data-lang="t1-desc">
+                                    <p class="timeline-desc" data-lang="t1-desc">
                                         Sebuah aplikasi web interaktif yang dibangun menggunakan Python untuk mengotomatisasi dan memvisualisasikan ekstraksi kurva dispersi gelombang Rayleigh dari data seismik pasif (mikrotremor) menggunakan metode SPAC (Spatial Autocorrelation). Mendukung geometri array umum (tata letak segitiga sama sisi dan melingkar hingga 20 sesi), aplikasi ini menyederhanakan pemrosesan sinyal geofisika yang kompleks, menawarkan alat yang andal dan mudah diakses bagi para geofisikawan untuk pembuatan profil kecepatan gelombang geser (Vs) 1D dan karakterisasi lokasi.
                                     </p>
                                     <ul class="timeline-list">
@@ -395,8 +415,8 @@
                                         <li data-lang="t1-bullet-3">Mengekspor kurva dispersi yang cocok secara instan melalui antarmuka visual yang intuitif dan sangat interaktif.</li>
                                     </ul>
                                     <div class="project-links">
-                                        <a href="https://spac-arq.streamlit.app/" target="_blank" class="btn btn-primary btn-sm" data-lang="t1-link-demo">
-                                            <i class="fas fa-rocket"></i> Buka Aplikasi Streamlit <i class="fas fa-external-link-alt"></i>
+                                        <a href="https://spac-arq.streamlit.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" data-lang="t1-link-demo">
+                                            Buka Aplikasi Streamlit <i class="fas fa-arrow-up-right-from-square"></i>
                                         </a>
                                     </div>
                                 </div>
@@ -404,8 +424,8 @@
                                     <div class="gallery-thumbnail open-gallery-btn" data-images="assets/images/SPACWEB.png" data-captions-id="Antarmuka Pengolahan Aplikasi SPAC-ARQ Streamlit" data-captions-en="SPAC-ARQ Streamlit App Processing Interface" data-captions="Antarmuka Pengolahan Aplikasi SPAC-ARQ Streamlit">
                                         <img src="assets/images/SPACWEB.png" alt="Aplikasi SPAC-ARQ Streamlit Preview">
                                         <div class="gallery-overlay">
-                                            <i class="fas fa-search-plus"></i>
                                             <span data-lang="t1-gallery">Lihat Screenshot Aplikasi</span>
+                                            <i class="fas fa-expand"></i>
                                         </div>
                                     </div>
                                 </div>
@@ -415,10 +435,12 @@
 
                     <!-- Timeline Item 2: EarthScope -->
                     <div class="timeline-item" data-category="project">
-                        <div class="timeline-badge"><i class="fas fa-project-diagram"></i></div>
-                        <div class="timeline-content glass-panel">
+                        <div class="timeline-rail">
+                            <span class="timeline-date">Jun 2025 - Sep 2025</span>
+                            <span class="timeline-cat-pill">Seismology Project</span>
+                        </div>
+                        <div class="timeline-content surface-card">
                             <div class="timeline-header">
-                                <span class="timeline-date">Jun 2025 - Sep 2025</span>
                                 <h3 data-lang="t2-title">Proyek Mahasiswa</h3>
                                 <h4 class="company-name">EarthScope 2025 Seismology Skill Building Workshop</h4>
                             </div>
@@ -431,8 +453,8 @@
                                         <li data-lang="t2-bullet-4">Membuat skrip untuk memvisualisasikan data episenter menjadi peta sebaran seismik guna mempermudah analisis pola patahan dan kondisi tektonik regional.</li>
                                     </ul>
                                     <div class="project-links">
-                                        <a href="https://github.com/ahmadrianul/Investigating-the-2018-Palu-Earthquake-Seismicity-Mapping-and-Waveform-Analysis" target="_blank" class="btn btn-outline btn-sm">
-                                            <i class="fab fa-github"></i> Repositori GitHub
+                                        <a href="https://github.com/ahmadrianul/Investigating-the-2018-Palu-Earthquake-Seismicity-Mapping-and-Waveform-Analysis" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+                                            <i class="fab fa-github"></i> <span data-lang="t2-link-github">Repositori GitHub</span>
                                         </a>
                                     </div>
                                 </div>
@@ -440,8 +462,8 @@
                                     <div class="gallery-thumbnail open-gallery-btn" data-images="assets/images/Seismogram_palu1.png, assets/images/Seismogram_palu2.png, assets/images/Seismogram_palu3.png, assets/images/Seismogram_palu4.png" data-captions-id="Palu Mainshock and Tectonic Setting, Analisis Waveform Seismogram Palu, Parameter Sumber Gempa Palu, Visualisasi Episenter Palu 2018" data-captions-en="Palu Mainshock and Tectonic Setting, Palu Seismogram Waveform Analysis, Palu Earthquake Source Parameters, Palu 2018 Epicenter Visualization" data-captions="Palu Mainshock and Tectonic Setting, Analisis Waveform Seismogram Palu, Parameter Sumber Gempa Palu, Visualisasi Episenter Palu 2018">
                                         <img src="assets/images/Seismogram_palu1.png" alt="Dokumentasi Seismogram Palu">
                                         <div class="gallery-overlay">
-                                            <i class="fas fa-images"></i>
                                             <span data-lang="t2-gallery">Lihat Galeri Foto (4 Foto)</span>
+                                            <i class="fas fa-images"></i>
                                         </div>
                                     </div>
                                 </div>
@@ -451,11 +473,13 @@
 
                     <!-- Timeline Item 3: Passive Seismic SPAC -->
                     <div class="timeline-item" data-category="fieldwork">
-                        <div class="timeline-badge"><i class="fas fa-campground"></i></div>
-                        <div class="timeline-content glass-panel">
+                        <div class="timeline-rail">
+                            <span class="timeline-date">Januari 2025</span>
+                            <span class="timeline-cat-pill">Field Acquisition</span>
+                        </div>
+                        <div class="timeline-content surface-card">
                             <div class="timeline-header">
-                                <span class="timeline-date">Januari 2025</span>
-                                <h3 data-lang="t3-title">Operator Data Akuisisi Geofisika & Teknisi Lapangan</h3>
+                                <h3 data-lang="t3-title">Operator Data Akuisisi Geofisika &amp; Teknisi Lapangan</h3>
                                 <h4 class="company-name">Lab Geofisika Padat, Universitas Hasanuddin</h4>
                             </div>
                             <div class="timeline-body has-media">
@@ -470,8 +494,8 @@
                                     <div class="gallery-thumbnail open-gallery-btn" data-images="assets/images/spacgowa (1).jpg, assets/images/spacgowa (2).png, assets/images/spacgowa (3).png, assets/images/spacgowa (4).png" data-captions-id="Dokumentasi Lapangan SPAC Gowa 1, Dokumentasi Lapangan SPAC Gowa 2, Dokumentasi Lapangan SPAC Gowa 3, Dokumentasi Lapangan SPAC Gowa 4" data-captions-en="Field Documentation SPAC Gowa 1, Field Documentation SPAC Gowa 2, Field Documentation SPAC Gowa 3, Field Documentation SPAC Gowa 4" data-captions="Dokumentasi Lapangan SPAC Gowa 1, Dokumentasi Lapangan SPAC Gowa 2, Dokumentasi Lapangan SPAC Gowa 3, Dokumentasi Lapangan SPAC Gowa 4">
                                         <img src="assets/images/spacgowa (2).png" alt="Dokumentasi SPAC Gowa">
                                         <div class="gallery-overlay">
-                                            <i class="fas fa-images"></i>
                                             <span data-lang="t3-gallery">Lihat Galeri Foto (4 Foto)</span>
+                                            <i class="fas fa-images"></i>
                                         </div>
                                     </div>
                                 </div>
@@ -481,10 +505,12 @@
 
                     <!-- Timeline Item 4: GPR Somba Opu -->
                     <div class="timeline-item" data-category="fieldwork">
-                        <div class="timeline-badge"><i class="fas fa-radar"></i></div>
-                        <div class="timeline-content glass-panel">
+                        <div class="timeline-rail">
+                            <span class="timeline-date">Desember 2024</span>
+                            <span class="timeline-cat-pill">GPR Survey</span>
+                        </div>
+                        <div class="timeline-content surface-card">
                             <div class="timeline-header">
-                                <span class="timeline-date">Desember 2024</span>
                                 <h3 data-lang="t4-title">Operator Data Akuisisi Geofisika</h3>
                                 <h4 class="company-name">Lab Geofisika Padat, Universitas Hasanuddin</h4>
                             </div>
@@ -499,8 +525,8 @@
                                     <div class="gallery-thumbnail open-gallery-btn" data-images="assets/images/Dokuemtasi Akuisisi GPR.jpeg, assets/images/Dokuemtasi Akuisisi GPR (2).jpg" data-captions-id="Akuisisi Lapangan GPR di Benteng Somba Opu, Pengukuran Lintasan Survei GPR" data-captions-en="GPR Field Acquisition at Somba Opu Fort, GPR Survey Line Measurement" data-captions="Akuisisi Lapangan GPR di Benteng Somba Opu, Pengukuran Lintasan Survei GPR">
                                         <img src="assets/images/Dokuemtasi Akuisisi GPR.jpeg" alt="Akuisisi Lapangan GPR">
                                         <div class="gallery-overlay">
-                                            <i class="fas fa-images"></i>
                                             <span data-lang="t4-gallery">Lihat Galeri Foto (2 Foto)</span>
+                                            <i class="fas fa-images"></i>
                                         </div>
                                     </div>
                                 </div>
@@ -510,10 +536,12 @@
 
                     <!-- Timeline Item 5: Petrophysics -->
                     <div class="timeline-item" data-category="project">
-                        <div class="timeline-badge"><i class="fas fa-oil-well"></i></div>
-                        <div class="timeline-content glass-panel">
+                        <div class="timeline-rail">
+                            <span class="timeline-date">Nov 2024 - Des 2024</span>
+                            <span class="timeline-cat-pill">Case Study</span>
+                        </div>
+                        <div class="timeline-content surface-card">
                             <div class="timeline-header">
-                                <span class="timeline-date">Nov 2024 - Des 2024</span>
                                 <h3 data-lang="t5-title">Analisis Petrofisika (Studi Kasus)</h3>
                                 <h4 class="company-name">Lab Geofisika Padat, Universitas Hasanuddin</h4>
                             </div>
@@ -529,8 +557,8 @@
                                     <div class="gallery-thumbnail open-gallery-btn" data-images="assets/images/petro (1).png, assets/images/petro (2).png, assets/images/petro (3).png" data-captions-id="Dokumentasi Analisis Petrofisika 1, Dokumentasi Analisis Petrofisika 2, Dokumentasi Analisis Petrofisika 3" data-captions-en="Petrophysics Analysis Documentation 1, Petrophysics Analysis Documentation 2, Petrophysics Analysis Documentation 3" data-captions="Dokumentasi Analisis Petrofisika 1, Dokumentasi Analisis Petrofisika 2, Dokumentasi Analisis Petrofisika 3">
                                         <img src="assets/images/petro (1).png" alt="Dokumentasi Analisis Petrofisika">
                                         <div class="gallery-overlay">
-                                            <i class="fas fa-images"></i>
                                             <span data-lang="t5-gallery">Lihat Galeri Foto (3 Foto)</span>
+                                            <i class="fas fa-images"></i>
                                         </div>
                                     </div>
                                 </div>
@@ -540,10 +568,12 @@
 
                     <!-- Timeline Item 6: Assistant Mapping & Drone -->
                     <div class="timeline-item" data-category="fieldwork">
-                        <div class="timeline-badge"><i class="fas fa-satellite"></i></div>
-                        <div class="timeline-content glass-panel">
+                        <div class="timeline-rail">
+                            <span class="timeline-date">Jan 2024 - Nov 2024</span>
+                            <span class="timeline-cat-pill">Field Assistant</span>
+                        </div>
+                        <div class="timeline-content surface-card">
                             <div class="timeline-header">
-                                <span class="timeline-date">Jan 2024 - Nov 2024</span>
                                 <h3 data-lang="t6-title">Asisten Lapangan Metode Pemetaan dan Drone</h3>
                                 <h4 class="company-name">Departemen Geofisika, Universitas Hasanuddin</h4>
                             </div>
@@ -554,15 +584,15 @@
                                         <li data-lang="t6-bullet-2">Memberikan pelatihan kepada para praktisi tentang penggunaan Agisoft Metashape untuk pemrosesan fotogrametri drone yang sesuai dan penggunaan ArcGIS/QGIS untuk manajemen data, digitalisasi, dan pembuatan peta.</li>
                                         <li data-lang="t6-bullet-3">Memberikan pengarahan teknis tentang metodologi survei topografi, khususnya metode poligon untuk memastikan penentuan batas dan koordinat yang akurat.</li>
                                         <li data-lang="t6-bullet-4">Mendemonstrasikan penerapan perangkat lunak Surfer untuk melakukan interpolasi berbasis grid, menghasilkan peta kontur terperinci dan model permukaan dua dimensi.</li>
-                                        <li data-lang="t6-bullet-5">Melaksanakan kontrol data (QA/QC) pada >70 data yang didapat di lapangan dan memberikan evaluasi kinerja serta skor penilaian untuk para praktisi.</li>
+                                        <li data-lang="t6-bullet-5">Melaksanakan kontrol data (QA/QC) pada &gt;70 data yang didapat di lapangan dan memberikan evaluasi kinerja serta skor penilaian untuk para praktisi.</li>
                                     </ul>
                                 </div>
                                 <div class="gallery-preview-container">
                                     <div class="gallery-thumbnail open-gallery-btn" data-images="assets/images/Dokumetasi Asisten Perpetaan 1.JPG, assets/images/Dokumetasi Asisten Perpetaan 2 (Drone).jpg, assets/images/Dokumetasi Asisten Perpetaan 3 (DEM).png, assets/images/Dokumetasi Asisten Perpetaan 4 (Kontur dan Orthomosaic).png, assets/images/Dokumetasi Asisten Perpetaan 5 (Kontur dari Aplikasi Surfer).jpg" data-captions-id="Kegiatan Asistensi Lapangan Pemetaan Topografi, Pengarahan Teknis Penerbangan Drone Fotogrametri, Model Digital Elevasi (DEM) Hasil Pemrosesan, Hasil Peta Kontur dan Orthomosaic Desa, Visualisasi Peta Kontur 2D/3D Menggunakan Aplikasi Surfer" data-captions-en="Field Assistant Activity for Topographic Mapping, Technical Briefing for Drone Photogrammetry, Digital Elevation Model (DEM) Processing Output, Contour and Orthomosaic Village Map Output, 2D/3D Contour Map Visualization Using Surfer App" data-captions="Kegiatan Asistensi Lapangan Pemetaan Topografi, Pengarahan Teknis Penerbangan Drone Fotogrametri, Model Digital Elevasi (DEM) Hasil Pemrosesan, Hasil Peta Kontur dan Orthomosaic Desa, Visualisasi Peta Kontur 2D/3D Menggunakan Aplikasi Surfer">
                                         <img src="assets/images/Dokumetasi Asisten Perpetaan 2 (Drone).jpg" alt="Dokumentasi Asistensi Pemetaan dan Drone">
                                         <div class="gallery-overlay">
-                                            <i class="fas fa-images"></i>
                                             <span data-lang="t6-gallery">Lihat Galeri Foto (5 Foto)</span>
+                                            <i class="fas fa-images"></i>
                                         </div>
                                     </div>
                                 </div>
@@ -572,10 +602,12 @@
 
                     <!-- Timeline Item 7: HAGI SC UH -->
                     <div class="timeline-item" data-category="org">
-                        <div class="timeline-badge"><i class="fas fa-users"></i></div>
-                        <div class="timeline-content glass-panel">
+                        <div class="timeline-rail">
+                            <span class="timeline-date">Apr 2022 - Sep 2024</span>
+                            <span class="timeline-cat-pill">Organization</span>
+                        </div>
+                        <div class="timeline-content surface-card">
                             <div class="timeline-header">
-                                <span class="timeline-date">Apr 2022 - Sep 2024</span>
                                 <h3 data-lang="t7-title">Ketua Divisi Akademik</h3>
                                 <h4 class="company-name">Himpunan Ahli Geofisika Indonesia Student Chapter Universitas Hasanuddin (HAGI SC UH)</h4>
                             </div>
@@ -591,10 +623,12 @@
 
                     <!-- Timeline Item 8: Internship BMKG -->
                     <div class="timeline-item" data-category="fieldwork">
-                        <div class="timeline-badge"><i class="fas fa-house-damage"></i></div>
-                        <div class="timeline-content glass-panel">
+                        <div class="timeline-rail">
+                            <span class="timeline-date" data-lang="t8-date">Juli 2023 - Agustus 2023</span>
+                            <span class="timeline-cat-pill">Internship</span>
+                        </div>
+                        <div class="timeline-content surface-card">
                             <div class="timeline-header">
-                                <span class="timeline-date" data-lang="t8-date">Juli 2023 - Agustus 2023</span>
                                 <h3 data-lang="t8-title">Magang Geofisika</h3>
                                 <h4 class="company-name">BBMKG Wilayah IV Makassar (BMKG)</h4>
                             </div>
@@ -610,8 +644,8 @@
                                     <div class="gallery-thumbnail open-gallery-btn" data-images="assets/images/Dokumetasi Magang BMKG 1 (Ruang Seiscomp).jpg, assets/images/Dokumetasi Magang BMKG 2 (Picking P dan S Wave 4 Phase).jpg, assets/images/Dokumetasi Magang BMKG 3 (Relocate Event Gempa).jpg, assets/images/Dokumetasi Magang BMKG 4 (Event Summary).jpg, assets/images/Dokumetasi Magang BMKG 5 (Hasil Kerja).jpg, assets/images/Dokumetasi Magang BMKG 6 (Akuisiss Data HVSR).jpg" data-captions-id="Monitoring Real-time Seismik Menggunakan SeisComP BBMKG Makassar, Proses Picking Manual Fase Gelombang P dan S, Relokasi Hiposenter dan Penentuan Magnitudo Gempa Bumi, Ringkasan Parameter Event Gempabumi Terkatalog, Analisis Data Hasil Monitoring Harian Gempabumi, Pengukuran dan Akuisisi Data Lapangan Metode HVSR" data-captions-en="Real-time Seismic Monitoring Using SeisComP at BBMKG Makassar, Manual P and S Wave Phase Picking Process, Hypocenter Relocation and Earthquake Magnitude Determination, Cataloged Earthquake Event Parameter Summary, Data Analysis of Daily Earthquake Monitoring, HVSR Method Field Measurement and Data Acquisition" data-captions="Monitoring Real-time Seismik Menggunakan SeisComP BBMKG Makassar, Proses Picking Manual Fase Gelombang P dan S, Relokasi Hiposenter dan Penentuan Magnitudo Gempa Bumi, Ringkasan Parameter Event Gempabumi Terkatalog, Analisis Data Hasil Monitoring Harian Gempabumi, Pengukuran dan Akuisisi Data Lapangan Metode HVSR">
                                         <img src="assets/images/Dokumetasi Magang BMKG 1 (Ruang Seiscomp).jpg" alt="Dokumentasi Magang BMKG Makassar">
                                         <div class="gallery-overlay">
-                                            <i class="fas fa-images"></i>
                                             <span data-lang="t8-gallery">Lihat Galeri Foto (6 Foto)</span>
+                                            <i class="fas fa-images"></i>
                                         </div>
                                     </div>
                                 </div>
@@ -621,10 +655,12 @@
 
                     <!-- Timeline Item 9: HMGF UH -->
                     <div class="timeline-item" data-category="org">
-                        <div class="timeline-badge"><i class="fas fa-users-cog"></i></div>
-                        <div class="timeline-content glass-panel">
+                        <div class="timeline-rail">
+                            <span class="timeline-date" data-lang="t9-date">Nov 2021 - Agu 2023</span>
+                            <span class="timeline-cat-pill">Organization</span>
+                        </div>
+                        <div class="timeline-content surface-card">
                             <div class="timeline-header">
-                                <span class="timeline-date" data-lang="t9-date">Nov 2021 - Agu 2023</span>
                                 <h3 data-lang="t9-title">Anggota Akademik</h3>
                                 <h4 class="company-name">Himpunan Mahasiswa Geofisika Universitas Hasanuddin (HMGF UH)</h4>
                             </div>
@@ -639,10 +675,12 @@
 
                     <!-- Timeline Item 10: KKN Tematik Kebencanaan -->
                     <div class="timeline-item" data-category="fieldwork">
-                        <div class="timeline-badge"><i class="fas fa-hand-holding-heart"></i></div>
-                        <div class="timeline-content glass-panel">
+                        <div class="timeline-rail">
+                            <span class="timeline-date" data-lang="t10-date">Desember 2022 - Februari 2023</span>
+                            <span class="timeline-cat-pill">Community Service</span>
+                        </div>
+                        <div class="timeline-content surface-card">
                             <div class="timeline-header">
-                                <span class="timeline-date" data-lang="t10-date">Desember 2022 - Februari 2023</span>
                                 <h3 data-lang="t10-title">KKN Tematik Kebencanaan Universitas Hasanuddin (Pengabdian Masyarakat)</h3>
                                 <h4 class="company-name">Desa Limbong Wara, Luwu Utara</h4>
                             </div>
@@ -657,8 +695,8 @@
                                     <div class="gallery-thumbnail open-gallery-btn" data-images="assets/images/Dokumentasi KKN 1.jpg, assets/images/Dokumentasi KKN 2.jpg" data-captions-id="Sosialisasi dan Penyerahan Peta KKN Limbong Wara, Kegiatan Kerja Bakti dan Koordinasi Desa" data-captions-en="Socialization and Handover of Limbong Wara KKN Map, Community Work and Village Coordination Activity" data-captions="Sosialisasi dan Penyerahan Peta KKN Limbong Wara, Kegiatan Kerja Bakti dan Koordinasi Desa">
                                         <img src="assets/images/Dokumentasi KKN 1.jpg" alt="Dokumentasi KKN Limbong Wara">
                                         <div class="gallery-overlay">
-                                            <i class="fas fa-images"></i>
                                             <span data-lang="t10-gallery">Lihat Galeri Foto (2 Foto)</span>
+                                            <i class="fas fa-images"></i>
                                         </div>
                                     </div>
                                 </div>
@@ -668,11 +706,13 @@
 
                     <!-- Timeline Item 11: Bawakaraeng Mapping -->
                     <div class="timeline-item" data-category="project">
-                        <div class="timeline-badge"><i class="fas fa-map-marked-alt"></i></div>
-                        <div class="timeline-content glass-panel">
+                        <div class="timeline-rail">
+                            <span class="timeline-date" data-lang="t11-date">Nov 2022 - Des 2022</span>
+                            <span class="timeline-cat-pill">Photogrammetry</span>
+                        </div>
+                        <div class="timeline-content surface-card">
                             <div class="timeline-header">
-                                <span class="timeline-date" data-lang="t11-date">Nov 2022 - Des 2022</span>
-                                <h3 data-lang="t11-title">Proyek Pemetaan Kawasan Lereng Bawakaraeng</h3>
+                                <h3 data-lang="t11-title">Kartografer</h3>
                                 <h4 class="company-name">Lab Geoinformatika, Universitas Hasanuddin</h4>
                             </div>
                             <div class="timeline-body has-media">
@@ -687,8 +727,8 @@
                                     <div class="gallery-thumbnail open-gallery-btn" data-images="assets/images/Dokumetasi Project Bawakareang 1.jpg, assets/images/Dokumetasi Project Bawakareang 2.jpg" data-captions-id="Hasil Model DTM dan DSM Bawakaraeng, Peta Orthomosaic dan Kontur Lereng Gunung" data-captions-en="DTM and DSM Model Outputs of Bawakaraeng, Orthomosaic and Contour Slope Map" data-captions="Hasil Model DTM dan DSM Bawakaraeng, Peta Orthomosaic dan Kontur Lereng Gunung">
                                         <img src="assets/images/Dokumetasi Project Bawakareang 1.jpg" alt="Dokumentasi Proyek Pemetaan Bawakaraeng">
                                         <div class="gallery-overlay">
-                                            <i class="fas fa-images"></i>
                                             <span data-lang="t11-gallery">Lihat Galeri Foto (2 Foto)</span>
+                                            <i class="fas fa-images"></i>
                                         </div>
                                     </div>
                                 </div>
@@ -703,155 +743,141 @@
         <!-- Certifications & Publications Section -->
         <section id="certifications" class="certifications-section section-padding bg-alt">
             <div class="container">
-                <div class="section-title-wrapper text-center">
-                    <h2 class="section-title" data-lang="cert-title">Lisensi, Sertifikasi & Publikasi</h2>
-                    <div class="section-title-line"></div>
+                <div class="section-header">
+                    <span class="section-kicker">04 / Credentials &amp; Publication</span>
+                    <h2 class="section-title" data-lang="cert-title">Lisensi, Sertifikasi &amp; Publikasi</h2>
                 </div>
 
                 <!-- Featured Publication Card -->
-                <div class="publication-highlight glass-panel">
-                    <div class="pub-badge"><i class="fas fa-book"></i> <span data-lang="pub-badge">Publikasi Buku Terbit</span></div>
+                <div class="publication-highlight surface-card">
                     <div class="pub-content">
+                        <div class="pub-badge"><i class="fas fa-book-open"></i> <span data-lang="pub-badge">Publikasi Buku Terbit</span></div>
                         <h3 data-lang="pub-title">Prediksi Lintasan dan Laju Pusaran Siklon Tropis</h3>
-                        <p class="pub-meta">ISBN: 9789795304852 | Penerbit: Unhas Press (2023)</p>
+                        <p class="pub-meta" data-lang="pub-meta">ISBN: 9789795304852 · Penerbit: Unhas Press (2023)</p>
                         <p class="pub-desc" data-lang="pub-desc">
                             Buku kolaboratif (sebagai co-author) yang membahas tentang model pemodelan dan prediksi lintasan serta pergerakan siklon tropis menggunakan parameter meteorologi dan geofisika.
                         </p>
-                        <div class="pub-action" style="margin-top: 1.2rem;">
-                            <a href="https://drive.google.com/file/d/171GhfZZ1ZXb5i58dRxaaN5B1Pl8limhR/view" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" style="display: inline-flex; align-items: center; gap: 0.5rem; font-size: 0.88rem; padding: 0.55rem 1.2rem;">
-                                <i class="fas fa-external-link-alt"></i> <span data-lang="pub-link">Akses / Baca Buku</span>
-                            </a>
-                        </div>
+                    </div>
+                    <div class="pub-action">
+                        <a href="https://drive.google.com/file/d/171GhfZZ1ZXb5i58dRxaaN5B1Pl8limhR/view" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                            <span data-lang="pub-link">Akses / Baca Buku</span> <i class="fas fa-arrow-up-right-from-square"></i>
+                        </a>
                     </div>
                 </div>
 
-                <!-- Certifications Grid -->
-                <div class="certifications-grid grid">
-                    
-                    <div class="cert-card glass-panel">
-                        <div class="cert-icon"><i class="fas fa-users-cog"></i></div>
+                <!-- Certifications Editorial Ledger -->
+                <div class="certifications-grid">
+
+                    <div class="cert-card">
                         <div class="cert-info">
                             <h4>Well Operations Crew Resource Management (WOCRM)</h4>
                             <p class="cert-issuer">International Well Control Forum (IWCF)</p>
-                            <span class="cert-date" data-lang="cert-year-2026">Tahun 2026</span>
                         </div>
+                        <span class="cert-date" data-lang="cert-year-2026">Tahun 2026</span>
                     </div>
 
-                    <div class="cert-card glass-panel">
-                        <div class="cert-icon"><i class="fas fa-award"></i></div>
+                    <div class="cert-card">
                         <div class="cert-info">
                             <h4>Level 1 IWCF Programme</h4>
                             <p class="cert-issuer">International Well Control Forum (IWCF)</p>
-                            <span class="cert-date" data-lang="cert-year-2026">Tahun 2026</span>
                         </div>
+                        <span class="cert-date" data-lang="cert-year-2026">Tahun 2026</span>
                     </div>
- 
-                    <div class="cert-card glass-panel">
-                        <div class="cert-icon"><i class="fas fa-shield-virus"></i></div>
+
+                    <div class="cert-card">
                         <div class="cert-info">
                             <h4>Safety Compliance: CSMS Breakdown</h4>
                             <p class="cert-issuer">Sahara.id</p>
-                            <span class="cert-date" data-lang="cert-year-2026">Tahun 2026</span>
                         </div>
+                        <span class="cert-date" data-lang="cert-year-2026">Tahun 2026</span>
                     </div>
- 
-                    <div class="cert-card glass-panel">
-                        <div class="cert-icon"><i class="fas fa-fire-extinguisher"></i></div>
+
+                    <div class="cert-card">
                         <div class="cert-info">
                             <h4 data-lang="cert-c3-title">Diklat Pra POP (Pengawas Operasional Pertama)</h4>
                             <p class="cert-issuer">PT Grow Mining Corp Indonesia</p>
-                            <span class="cert-date" data-lang="cert-year-2026">Tahun 2026</span>
                         </div>
+                        <span class="cert-date" data-lang="cert-year-2026">Tahun 2026</span>
                     </div>
- 
-                    <div class="cert-card glass-panel">
-                        <div class="cert-icon"><i class="fas fa-wave-square"></i></div>
+
+                    <div class="cert-card">
                         <div class="cert-info">
                             <h4>Seismology Skill Building Workshop</h4>
                             <p class="cert-issuer">EarthScope Consortium</p>
-                            <span class="cert-date" data-lang="cert-year-2025">Tahun 2025</span>
                         </div>
+                        <span class="cert-date" data-lang="cert-year-2025">Tahun 2025</span>
                     </div>
 
-                    <div class="cert-card glass-panel">
-                        <div class="cert-icon"><i class="fas fa-globe-americas"></i></div>
+                    <div class="cert-card">
                         <div class="cert-info">
-                            <h4>Oil & Gas Industry Operations and Markets</h4>
+                            <h4>Oil &amp; Gas Industry Operations and Markets</h4>
                             <p class="cert-issuer">Duke University / Coursera</p>
-                            <span class="cert-date" data-lang="cert-year-2025">Tahun 2025</span>
                         </div>
+                        <span class="cert-date" data-lang="cert-year-2025">Tahun 2025</span>
                     </div>
- 
-                    <div class="cert-card glass-panel">
-                        <div class="cert-icon"><i class="fas fa-map"></i></div>
+
+                    <div class="cert-card">
                         <div class="cert-info">
                             <h4>Get Mapping Quickly with QGIS</h4>
                             <p class="cert-issuer">Map Academy / Udemy</p>
-                            <span class="cert-date" data-lang="cert-year-2024">Tahun 2024</span>
                         </div>
+                        <span class="cert-date" data-lang="cert-year-2024">Tahun 2024</span>
                     </div>
- 
-                    <div class="cert-card glass-panel">
-                        <div class="cert-icon"><i class="fas fa-hard-hat"></i></div>
+
+                    <div class="cert-card">
                         <div class="cert-info">
                             <h4>Workshop Trio Migas.id</h4>
-                            <p class="cert-issuer">Reservoir, Drilling & Production Techniques</p>
-                            <span class="cert-date" data-lang="cert-year-2024">Tahun 2024</span>
+                            <p class="cert-issuer">Reservoir, Drilling &amp; Production Techniques</p>
                         </div>
+                        <span class="cert-date" data-lang="cert-year-2024">Tahun 2024</span>
                     </div>
- 
-                    <div class="cert-card glass-panel">
-                        <div class="cert-icon"><i class="fas fa-chart-line"></i></div>
+
+                    <div class="cert-card">
                         <div class="cert-info">
                             <h4>Seismic Data Processing</h4>
                             <p class="cert-issuer">Open Learning USM MOOC</p>
-                            <span class="cert-date" data-lang="cert-year-2024">Tahun 2024</span>
                         </div>
+                        <span class="cert-date" data-lang="cert-year-2024">Tahun 2024</span>
                     </div>
- 
-                    <div class="cert-card glass-panel">
-                        <div class="cert-icon"><i class="fas fa-industry"></i></div>
+
+                    <div class="cert-card">
                         <div class="cert-info">
                             <h4>Petroleum School Migas.id Batch 8</h4>
                             <p class="cert-issuer">Migas.id</p>
-                            <span class="cert-date" data-lang="cert-year-2023">Tahun 2023</span>
                         </div>
+                        <span class="cert-date" data-lang="cert-year-2023">Tahun 2023</span>
                     </div>
- 
-                    <div class="cert-card glass-panel">
-                        <div class="cert-icon"><i class="fab fa-python"></i></div>
+
+                    <div class="cert-card">
                         <div class="cert-info">
                             <h4>Programming for Everybody (Python)</h4>
                             <p class="cert-issuer">University of Michigan / Coursera</p>
-                            <span class="cert-date" data-lang="cert-year-2022">Tahun 2022</span>
                         </div>
+                        <span class="cert-date" data-lang="cert-year-2022">Tahun 2022</span>
                     </div>
- 
-                    <div class="cert-card glass-panel">
-                        <div class="cert-icon"><i class="fab fa-python"></i></div>
+
+                    <div class="cert-card">
                         <div class="cert-info">
-                            <h4>Python for Data Science & GIS Analysis</h4>
+                            <h4>Python for Data Science &amp; GIS Analysis</h4>
                             <p class="cert-issuer">Geosoftware Community</p>
-                            <span class="cert-date" data-lang="cert-year-2021">Tahun 2021</span>
                         </div>
+                        <span class="cert-date" data-lang="cert-year-2021">Tahun 2021</span>
                     </div>
- 
-                    <div class="cert-card glass-panel">
-                        <div class="cert-icon"><i class="fas fa-trophy"></i></div>
+
+                    <div class="cert-card">
                         <div class="cert-info">
                             <h4 data-lang="cert-c11-title">Finalist Transfest Lomba Maket Nasional</h4>
                             <p class="cert-issuer">(HIMASEATRANS) FTK - ITS Surabaya</p>
-                            <span class="cert-date" data-lang="cert-year-2019">Tahun 2019</span>
                         </div>
+                        <span class="cert-date" data-lang="cert-year-2019">Tahun 2019</span>
                     </div>
- 
-                    <div class="cert-card glass-panel">
-                        <div class="cert-icon"><i class="fas fa-medal"></i></div>
+
+                    <div class="cert-card">
                         <div class="cert-info">
                             <h4 data-lang="cert-c12-title">Juara 3 OSN Kebumian Luwu Timur</h4>
                             <p class="cert-issuer">Olimpiade Sains Nasional</p>
-                            <span class="cert-date" data-lang="cert-year-2018">Tahun 2018</span>
                         </div>
+                        <span class="cert-date" data-lang="cert-year-2018">Tahun 2018</span>
                     </div>
 
                 </div>
@@ -861,19 +887,19 @@
         <!-- Contact Section -->
         <section id="contact" class="contact-section section-padding">
             <div class="container">
-                <div class="section-title-wrapper text-center">
+                <div class="section-header">
+                    <span class="section-kicker">05 / Direct Inquiry</span>
                     <h2 class="section-title" data-lang="contact-title">Kontak Hubung</h2>
-                    <div class="section-title-line"></div>
                 </div>
-                
-                <div class="contact-grid grid">
+
+                <div class="contact-grid">
                     <!-- Contact Info Panel -->
-                    <div class="contact-info-panel glass-panel">
+                    <div class="contact-info-panel surface-card">
                         <h3 data-lang="contact-subtitle-heading">Ayo Terhubung!</h3>
                         <p class="contact-sub" data-lang="contact-subtitle">
                             Saya selalu terbuka untuk berdiskusi tentang peluang magang/kerja, proyek kolaboratif, atau sekadar bertukar pikiran mengenai geofisika dan industri energi.
                         </p>
-                        
+
                         <div class="info-details">
                             <div class="info-item">
                                 <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
@@ -897,28 +923,27 @@
                                 </div>
                             </div>
                         </div>
- 
-                        <!-- Social Media Cards -->
+
+                        <!-- Social Media Links -->
                         <div class="social-links">
-                            <a href="https://linkedin.com" target="_blank" class="social-btn linkedin" aria-label="LinkedIn Profile">
+                            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-btn linkedin" aria-label="LinkedIn Profile">
                                 <i class="fab fa-linkedin-in"></i>
                             </a>
-                            <a href="https://github.com" target="_blank" class="social-btn github" aria-label="GitHub Profile">
+                            <a href="https://github.com/ahmadrianul" target="_blank" rel="noopener noreferrer" class="social-btn github" aria-label="GitHub Profile">
                                 <i class="fab fa-github"></i>
                             </a>
-                            <a href="https://wa.me/6282292612490" target="_blank" class="social-btn whatsapp" aria-label="Chat via WhatsApp">
+                            <a href="https://wa.me/6282292612490" target="_blank" rel="noopener noreferrer" class="social-btn whatsapp" aria-label="Chat via WhatsApp">
                                 <i class="fab fa-whatsapp"></i>
                             </a>
                         </div>
                     </div>
- 
+
                     <!-- Contact Form -->
-                    <div class="contact-form-panel glass-panel">
+                    <div class="contact-form-panel surface-card">
                         <h3 data-lang="contact-form-title">Kirim Pesan</h3>
                         <form id="contact-form">
-                            <!-- Masukkan Access Key Web3Forms Anda di value bawah ini -->
                             <input type="hidden" name="access_key" value="fab2d867-092a-4cb4-9fc3-0b57e6a52c38">
-                            
+
                             <div class="form-group">
                                 <label for="name" data-lang="form-label-name">Nama Lengkap</label>
                                 <input type="text" name="name" id="name" required placeholder="Masukkan nama lengkap Anda" data-lang="form-placeholder-name" data-placeholder-en="Enter your full name" data-placeholder-id="Masukkan nama lengkap Anda">
@@ -939,18 +964,18 @@
             </div>
         </section>
     </main>
- 
+
     <!-- Footer -->
     <footer class="main-footer">
-        <div class="container text-center">
+        <div class="container footer-inner">
             <p class="copyright" data-lang="footer-copyright">&copy; 2026 Ahmad Rianul Qauliah. All rights reserved.</p>
-            <p class="footer-note" data-lang="footer-note">Dibuat khusus untuk portofolio geofisika. Dihosting dengan cinta di GitHub Pages.</p>
+            <p class="footer-note" data-lang="footer-note">Portofolio Geofisika &amp; Analisis Spasial — Jakarta, Indonesia.</p>
         </div>
     </footer>
 
     <!-- Reusable Image Gallery Modal (Lightbox) -->
-    <div id="gallery-modal" class="modal">
-        <span class="close-modal">&times;</span>
+    <div id="gallery-modal" class="modal" role="dialog" aria-modal="true" aria-label="Image Gallery">
+        <button type="button" class="close-modal" aria-label="Close modal">&times;</button>
         <button class="modal-nav prev-btn" aria-label="Previous Image"><i class="fas fa-chevron-left"></i></button>
         <button class="modal-nav next-btn" aria-label="Next Image"><i class="fas fa-chevron-right"></i></button>
         <div class="modal-content">
@@ -960,6 +985,6 @@
     </div>
 
     <!-- JS Logic -->
-    <script src="script.js?v=20261019"></script>
+    <script src="script.js?v=20261209"></script>
 </body>
 </html>
