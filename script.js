@@ -518,21 +518,41 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     // ==========================================
-    // 6. SCROLL REVEAL ANIMATION
+    // 6. STAGGERED SCROLL REVEAL ANIMATION
     // ==========================================
+    const staggerGroups = [
+        '.hero-content .animate-reveal',
+        '.about-info, .about-education',
+        '.skills-category',
+        '.timeline-item',
+        '.publication-highlight',
+        '.cert-card',
+        '.contact-info-panel, .contact-form-panel'
+    ];
+
+    staggerGroups.forEach(selector => {
+        const els = document.querySelectorAll(selector);
+        els.forEach((el, idx) => {
+            if (!el.classList.contains('animate-reveal')) {
+                el.classList.add('animate-reveal');
+            }
+            const delay = Math.min(idx * 65, 320);
+            el.style.setProperty('--reveal-delay', `${delay}ms`);
+        });
+    });
+
     const revealElements = document.querySelectorAll('.animate-reveal');
-    
     const revealObserverOptions = {
         root: null,
-        rootMargin: '0px 0px -100px 0px',
-        threshold: 0.15
+        rootMargin: '0px 0px -60px 0px',
+        threshold: 0.08
     };
 
     const revealObserver = new IntersectionObserver((entries, observer) => {
         entries.forEach(entry => {
             if (entry.isIntersecting) {
                 entry.target.classList.add('active');
-                observer.unobserve(entry.target); // Trigger only once
+                observer.unobserve(entry.target);
             }
         });
     }, revealObserverOptions);
@@ -540,6 +560,158 @@ document.addEventListener('DOMContentLoaded', () => {
     revealElements.forEach(el => {
         revealObserver.observe(el);
     });
+
+    // ==========================================
+    // 6B. COUNT-UP METRIC COUNTERS
+    // ==========================================
+    const metricNumbers = document.querySelectorAll('.highlight-number[data-count]');
+    if (metricNumbers.length > 0) {
+        const counterObserver = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (!entry.isIntersecting) return;
+                const el = entry.target;
+                const target = parseFloat(el.getAttribute('data-count'));
+                const decimals = parseInt(el.getAttribute('data-decimals') || '0', 10);
+                const suffix = el.getAttribute('data-suffix') || '';
+                const pad = parseInt(el.getAttribute('data-pad') || '0', 10);
+                const duration = 1100;
+                const startTime = performance.now();
+
+                const tick = (now) => {
+                    const progress = Math.min(1, (now - startTime) / duration);
+                    const eased = 1 - Math.pow(1 - progress, 3);
+                    const current = target * eased;
+                    let text = decimals > 0 ? current.toFixed(decimals) : Math.round(current).toString();
+                    if (pad > 0) text = text.padStart(pad, '0');
+                    el.textContent = text + suffix;
+                    if (progress < 1) requestAnimationFrame(tick);
+                };
+
+                requestAnimationFrame(tick);
+                observer.unobserve(el);
+            });
+        }, { threshold: 0.4 });
+
+        metricNumbers.forEach(el => counterObserver.observe(el));
+    }
+
+    // ==========================================
+    // 6C. SPOTLIGHT HOVER ON CARDS
+    // ==========================================
+    const spotlightCards = document.querySelectorAll('.surface-card, .cert-card');
+    spotlightCards.forEach(card => {
+        card.addEventListener('mousemove', (e) => {
+            const rect = card.getBoundingClientRect();
+            card.style.setProperty('--mx', `${e.clientX - rect.left}px`);
+            card.style.setProperty('--my', `${e.clientY - rect.top}px`);
+        });
+    });
+
+    // ==========================================
+    // 6D. TOPOGRAPHIC CONTOUR PARALLAX (HERO)
+    // ==========================================
+    const heroSection = document.getElementById('hero');
+    const topoSvg = document.querySelector('.topo-svg');
+    if (heroSection && topoSvg && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        heroSection.addEventListener('mousemove', (e) => {
+            const rect = heroSection.getBoundingClientRect();
+            const nx = (e.clientX - rect.left) / rect.width - 0.5;
+            const ny = (e.clientY - rect.top) / rect.height - 0.5;
+            topoSvg.style.transform = `translate3d(${nx * -18}px, ${ny * -14}px, 0)`;
+        });
+        heroSection.addEventListener('mouseleave', () => {
+            topoSvg.style.transform = 'translate3d(0, 0, 0)';
+        });
+    }
+
+    // ==========================================
+    // 6E. LIVE INTERACTIVE SEISMOGRAM STRIP
+    // ==========================================
+    const seismoCanvas = document.getElementById('hero-seismogram');
+    if (seismoCanvas && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        const ctx = seismoCanvas.getContext('2d');
+        let phase = 0;
+        let focusX = 0.5;
+        let energy = 0.35;
+
+        const resizeSeismo = () => {
+            const rect = seismoCanvas.getBoundingClientRect();
+            const dpr = Math.min(window.devicePixelRatio || 1, 2);
+            seismoCanvas.width = Math.max(240, Math.floor(rect.width * dpr));
+            seismoCanvas.height = Math.max(36, Math.floor(rect.height * dpr));
+        };
+
+        resizeSeismo();
+        window.addEventListener('resize', resizeSeismo);
+
+        seismoCanvas.addEventListener('mousemove', (e) => {
+            const rect = seismoCanvas.getBoundingClientRect();
+            focusX = Math.max(0.05, Math.min(0.95, (e.clientX - rect.left) / rect.width));
+            energy = 1.0;
+        });
+
+        seismoCanvas.addEventListener('mouseleave', () => {
+            energy = 0.35;
+        });
+
+        const drawSeismo = () => {
+            const w = seismoCanvas.width;
+            const h = seismoCanvas.height;
+            const dpr = Math.min(window.devicePixelRatio || 1, 2);
+            const styles = getComputedStyle(document.body);
+            const accent = styles.getPropertyValue('--accent').trim() || '#1d4ed8';
+            const secondary = styles.getPropertyValue('--secondary').trim() || '#c2410c';
+            const border = styles.getPropertyValue('--border-color').trim() || '#dce3ee';
+
+            ctx.clearRect(0, 0, w, h);
+
+            // Baseline
+            ctx.strokeStyle = border;
+            ctx.lineWidth = 1;
+            ctx.beginPath();
+            ctx.moveTo(0, h / 2);
+            ctx.lineTo(w, h / 2);
+            ctx.stroke();
+
+            // Subtle secondary Cobalt harmonic trace
+            ctx.strokeStyle = accent;
+            ctx.globalAlpha = 0.32;
+            ctx.lineWidth = 1.2 * dpr;
+            ctx.beginPath();
+            for (let x = 0; x <= w; x += 3) {
+                const t = x / w;
+                const env = Math.exp(-Math.pow((t - focusX) * 5.2, 2));
+                const amp = (h * 0.28) * (0.12 + env * energy * 0.7);
+                const y = h / 2 + Math.sin(x * 0.045 - phase * 0.8) * Math.cos(x * 0.018 + phase * 0.3) * amp;
+                if (x === 0) ctx.moveTo(x, y);
+                else ctx.lineTo(x, y);
+            }
+            ctx.stroke();
+
+            // Primary Copper P/S seismic trace
+            ctx.strokeStyle = secondary;
+            ctx.globalAlpha = 0.92;
+            ctx.lineWidth = 1.75 * dpr;
+            ctx.beginPath();
+            for (let x = 0; x <= w; x += 2) {
+                const t = x / w;
+                const packet1 = Math.exp(-Math.pow((t - focusX) * 6.5, 2));
+                const packet2 = 0.55 * Math.exp(-Math.pow((t - ((focusX + 0.35) % 1)) * 8.0, 2));
+                const amp = (h * 0.42) * (0.1 + (packet1 + packet2) * energy);
+                const y = h / 2 + Math.sin(x * 0.085 - phase) * Math.cos(x * 0.022 + phase * 0.45) * amp;
+                if (x === 0) ctx.moveTo(x, y);
+                else ctx.lineTo(x, y);
+            }
+            ctx.stroke();
+            ctx.globalAlpha = 1;
+
+            phase += 0.095;
+            energy += (0.36 - energy) * 0.025;
+            requestAnimationFrame(drawSeismo);
+        };
+
+        requestAnimationFrame(drawSeismo);
+    }
 
     // ==========================================
     // 7. CONTACT FORM SUBMISSION HANDLING

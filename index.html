@@ -17,10 +17,10 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
     <!-- Favicon -->
-    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg?v=20261209_v5">
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg?v=20261210">
 
     <!-- Custom CSS -->
-    <link rel="stylesheet" href="style.css?v=20261209">
+    <link rel="stylesheet" href="style.css?v=20261210_v2">
 </head>
 <body class="light-theme">
 
@@ -126,7 +126,7 @@
                 <div class="hero-visual animate-reveal">
                     <div class="portrait-plate">
                         <div class="photo-frame">
-                            <img src="assets/images/Profile.png" alt="Ahmad Rianul Qauliah" class="profile-photo">
+                            <img src="assets/images/ProfileWithBg.jpg" alt="Ahmad Rianul Qauliah" class="profile-photo">
                         </div>
                         <div class="plate-caption">
                             <span class="plate-caption-strong">FIG. 01 — PROFILE</span>
@@ -146,6 +146,14 @@
                 </div>
             </div>
         </section>
+
+        <!-- Live Interactive Seismogram Strip -->
+        <div class="seismogram-strip" aria-label="Interactive Seismic Waveform">
+            <div class="container seismogram-inner">
+                <span class="seismogram-label">LIVE TRACE · BHZ</span>
+                <canvas id="hero-seismogram"></canvas>
+            </div>
+        </div>
 
         <!-- About Section -->
         <section id="about" class="about-section section-padding">
@@ -168,19 +176,19 @@
                         <!-- Architectural Metrics Strip -->
                         <div class="highlights-strip">
                             <div class="highlight-item">
-                                <span class="highlight-number">3.75</span>
+                                <span class="highlight-number" data-count="3.75" data-decimals="2">3.75</span>
                                 <span class="highlight-label" data-lang="about-edu-gpa">GPA (IPK)</span>
                             </div>
                             <div class="highlight-item">
-                                <span class="highlight-number">7+</span>
+                                <span class="highlight-number" data-count="7" data-suffix="+">7+</span>
                                 <span class="highlight-label" data-lang="about-highlights-cert">Lisensi &amp; Sertifikasi Relevan</span>
                             </div>
                             <div class="highlight-item">
-                                <span class="highlight-number">5+</span>
+                                <span class="highlight-number" data-count="5" data-suffix="+">5+</span>
                                 <span class="highlight-label" data-lang="about-highlights-assistant">Asisten Praktikum &amp; Riset</span>
                             </div>
                             <div class="highlight-item">
-                                <span class="highlight-number">01</span>
+                                <span class="highlight-number" data-count="1" data-pad="2">01</span>
                                 <span class="highlight-label" data-lang="about-highlights-book">Buku Terbit (Co-Author)</span>
                             </div>
                         </div>
@@ -222,26 +230,40 @@
                             <h3><i class="fas fa-layer-group"></i> <span data-lang="skills-tech">Keahlian Teknis</span></h3>
                             <span class="skills-cat-index">01</span>
                         </div>
-                        <div class="skills-grid">
-                            <div class="skill-tag">Geophysical Field Acquisition</div>
-                            <div class="skill-tag">Microtremor (SPAC/HVSR)</div>
-                            <div class="skill-tag">GPR (Ground Penetrating Radar)</div>
-                            <div class="skill-tag">Seismic Data Processing</div>
-                            <div class="skill-tag">Seismic Interpretation</div>
-                            <div class="skill-tag">Waveform Analysis</div>
-                            <div class="skill-tag">Subsurface Data Analysis</div>
-                            <div class="skill-tag">GIS &amp; Spatial Analysis</div>
-                            <div class="skill-tag">Drone Photogrammetry</div>
-                            <div class="skill-tag">DEM/DTM Generation</div>
-                            <div class="skill-tag">Topographic Survey</div>
-                            <div class="skill-tag">Data Analysis &amp; QA/QC</div>
-                            <div class="skill-tag">Data Visualization</div>
-                            <div class="skill-tag">Database Management</div>
-                            <div class="skill-tag">Microsoft Office</div>
-                            <div class="skill-tag">Risk Assessment</div>
-                            <div class="skill-tag">Hazard Identification</div>
-                            <div class="skill-tag">Real-time Seismic Monitoring</div>
-                            <div class="skill-tag">HSE Awareness</div>
+                        <div class="skill-groups">
+                            <div class="skill-group">
+                                <span class="skill-group-title">Subsurface &amp; Seismic</span>
+                                <div class="skills-grid">
+                                    <div class="skill-tag">Geophysical Field Acquisition</div>
+                                    <div class="skill-tag">Microtremor (SPAC/HVSR)</div>
+                                    <div class="skill-tag">GPR (Ground Penetrating Radar)</div>
+                                    <div class="skill-tag">Seismic Data Processing</div>
+                                    <div class="skill-tag">Seismic Interpretation</div>
+                                    <div class="skill-tag">Waveform Analysis</div>
+                                    <div class="skill-tag">Subsurface Data Analysis</div>
+                                    <div class="skill-tag">Real-time Seismic Monitoring</div>
+                                </div>
+                            </div>
+                            <div class="skill-group">
+                                <span class="skill-group-title">Geospatial &amp; Mapping</span>
+                                <div class="skills-grid">
+                                    <div class="skill-tag">GIS &amp; Spatial Analysis</div>
+                                    <div class="skill-tag">Drone Photogrammetry</div>
+                                    <div class="skill-tag">DEM/DTM Generation</div>
+                                    <div class="skill-tag">Topographic Survey</div>
+                                </div>
+                            </div>
+                            <div class="skill-group">
+                                <span class="skill-group-title">Data, Risk &amp; HSE</span>
+                                <div class="skills-grid">
+                                    <div class="skill-tag">Data Analysis &amp; QA/QC</div>
+                                    <div class="skill-tag">Data Visualization</div>
+                                    <div class="skill-tag">Database Management</div>
+                                    <div class="skill-tag">Risk Assessment</div>
+                                    <div class="skill-tag">Hazard Identification</div>
+                                    <div class="skill-tag">HSE Awareness</div>
+                                </div>
+                            </div>
                         </div>
                     </div>
 
@@ -985,6 +1007,6 @@
     </div>
 
     <!-- JS Logic -->
-    <script src="script.js?v=20261209"></script>
+    <script src="script.js?v=20261210"></script>
 </body>
 </html>
