@@ -147,7 +147,12 @@ document.addEventListener('DOMContentLoaded', () => {
             "form-label-message": "Pesan Anda",
             "form-submit": "Kirim Pesan",
             "footer-copyright": "&copy; 2026 Ahmad Rianul Qauliah. All rights reserved.",
-            "footer-note": "Portofolio Geofisika & Analisis Spasial — Jakarta, Indonesia."
+            "footer-note": "Portofolio Geofisika & Analisis Spasial — Jakarta, Indonesia.",
+            "nav-cv": "Lihat / Unduh CV",
+            "hero-cta-cv": "Lihat / Unduh CV",
+            "cv-modal-title": "Curriculum Vitae",
+            "cv-download": "Unduh PDF",
+            "cv-open-tab": "Buka Tab Baru"
         },
         en: {
             "nav-home": "Home",
@@ -292,7 +297,12 @@ document.addEventListener('DOMContentLoaded', () => {
             "form-label-message": "Your Message",
             "form-submit": "Send Message",
             "footer-copyright": "&copy; 2026 Ahmad Rianul Qauliah. All rights reserved.",
-            "footer-note": "Geophysics & Spatial Analysis Portfolio — Jakarta, Indonesia."
+            "footer-note": "Geophysics & Spatial Analysis Portfolio — Jakarta, Indonesia.",
+            "nav-cv": "View / Download CV",
+            "hero-cta-cv": "View / Download CV",
+            "cv-modal-title": "Curriculum Vitae",
+            "cv-download": "Download PDF",
+            "cv-open-tab": "Open in New Tab"
         }
     };
 
@@ -887,6 +897,55 @@ document.addEventListener('DOMContentLoaded', () => {
                     }, 300);
                     document.body.style.overflow = '';
                 }
+            }
+        });
+    }
+
+    // ==========================================
+    // 9. CV PREVIEW & DOWNLOAD MODAL
+    // ==========================================
+    const cvModal = document.getElementById('cv-modal');
+    const cvIframe = document.getElementById('cv-iframe');
+    const closeCvBtn = document.getElementById('close-cv-modal');
+    const openCvBtns = document.querySelectorAll('.open-cv-modal-btn');
+
+    const closeCvModal = () => {
+        if (!cvModal) return;
+        cvModal.classList.remove('show');
+        setTimeout(() => {
+            cvModal.style.display = 'none';
+        }, 250);
+        document.body.style.overflow = '';
+    };
+
+    if (cvModal && openCvBtns.length > 0) {
+        openCvBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                if (mobileNavPanel && mobileNavPanel.classList.contains('open')) {
+                    toggleMenu();
+                }
+                if (cvIframe && !cvIframe.getAttribute('src')) {
+                    cvIframe.src = cvIframe.getAttribute('data-src');
+                }
+                cvModal.style.display = 'flex';
+                setTimeout(() => cvModal.classList.add('show'), 10);
+                document.body.style.overflow = 'hidden';
+            });
+        });
+
+        if (closeCvBtn) {
+            closeCvBtn.addEventListener('click', closeCvModal);
+        }
+
+        cvModal.addEventListener('click', (e) => {
+            if (e.target === cvModal) {
+                closeCvModal();
+            }
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && cvModal.classList.contains('show')) {
+                closeCvModal();
             }
         });
     }
