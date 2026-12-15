@@ -949,5 +949,94 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         });
     }
+
+    // ==========================================
+    // 10. PRIVACY-FRIENDLY ANALYTICS (GOATCOUNTER)
+    // ==========================================
+    const paramOwner = urlParams.get('owner');
+
+    const showOwnerNotice = (message) => {
+        const notice = document.createElement('div');
+        notice.textContent = message;
+        notice.style.cssText = [
+            'position: fixed',
+            'bottom: 20px',
+            'right: 20px',
+            'z-index: 2000',
+            'background: var(--bg-surface)',
+            'color: var(--text-primary)',
+            'border: 1px solid var(--accent)',
+            'border-radius: var(--radius-sm)',
+            'padding: 0.75rem 1rem',
+            'font-family: var(--font-mono)',
+            'font-size: 0.78rem',
+            'box-shadow: var(--shadow-md)',
+            'max-width: 340px'
+        ].join(';');
+        document.body.appendChild(notice);
+        setTimeout(() => {
+            notice.remove();
+        }, 4000);
+    };
+
+    const cleanOwnerParamFromUrl = () => {
+        if (window.history && typeof window.history.replaceState === 'function') {
+            const cleanedUrl = new URL(window.location.href);
+            cleanedUrl.searchParams.delete('owner');
+            const nextUrl = cleanedUrl.pathname + (cleanedUrl.search ? cleanedUrl.search : '') + cleanedUrl.hash;
+            window.history.replaceState({}, '', nextUrl);
+        }
+    };
+
+    if (paramOwner === '1' || paramOwner === 'true') {
+        localStorage.setItem('gc-ignore-owner', '1');
+        localStorage.setItem('skipgc', 't');
+        cleanOwnerParamFromUrl();
+        showOwnerNotice('Owner mode active — visits from this browser will not be counted.');
+    } else if (paramOwner === '0' || paramOwner === 'false') {
+        localStorage.removeItem('gc-ignore-owner');
+        localStorage.removeItem('skipgc');
+        cleanOwnerParamFromUrl();
+        showOwnerNotice('Owner mode disabled — analytics tracking enabled on this browser.');
+    }
+
+    const isLocalEnv = window.location.protocol === 'file:'
+        || window.location.hostname === 'localhost'
+        || window.location.hostname === '127.0.0.1'
+        || window.location.hostname === '';
+    const isOwnerIgnored = localStorage.getItem('gc-ignore-owner') === '1'
+        || localStorage.getItem('skipgc') === 't';
+
+    if (!isLocalEnv && !isOwnerIgnored) {
+        const gcScript = document.createElement('script');
+        gcScript.async = true;
+        gcScript.src = 'https://gc.zgo.at/count.js';
+        gcScript.setAttribute('data-goatcounter', 'https://rianul.goatcounter.com/count');
+        document.head.appendChild(gcScript);
+    }
+
+    const trackEvent = (path, title) => {
+        if (isLocalEnv || isOwnerIgnored) return;
+        if (window.goatcounter && typeof window.goatcounter.count === 'function') {
+            window.goatcounter.count({ path, title, event: true });
+        }
+    };
+
+    const eventBindings = [
+        { selector: '.open-cv-modal-btn', path: 'event/cv-preview', title: 'CV Preview Opened' },
+        { selector: '#cv-modal a[href*="/export?format=pdf"]', path: 'event/cv-download-pdf', title: 'CV PDF Downloaded' },
+        { selector: '#cv-modal a[href*="/preview"]', path: 'event/cv-open-tab', title: 'CV Opened in New Tab' },
+        { selector: 'a.social-btn.linkedin', path: 'event/click-linkedin', title: 'Clicked LinkedIn' },
+        { selector: 'a.social-btn.github', path: 'event/click-github', title: 'Clicked GitHub' },
+        { selector: 'a.social-btn.whatsapp', path: 'event/click-whatsapp', title: 'Clicked WhatsApp' },
+        { selector: 'a[href*="spac-arq.streamlit.app"]', path: 'event/click-spac-app', title: 'Clicked SPAC-ARQ App' },
+        { selector: 'a[href*="drive.google.com"]', path: 'event/click-book', title: 'Clicked Published Book' }
+    ];
+
+    eventBindings.forEach(({ selector, path, title }) => {
+        document.querySelectorAll(selector).forEach(el => {
+            el.addEventListener('click', () => trackEvent(path, title));
+        });
+    });
 });
 
