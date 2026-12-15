@@ -112,6 +112,9 @@ document.addEventListener('DOMContentLoaded', () => {
             "t13-bullet-2": "Memperdalam pemahaman praktis tentang Studi Kelayakan (FS) pertambangan dan analisis geoteknik, mempelajari bagaimana eksplorasi bawah permukaan dan data geofisika diterapkan dalam sektor pertambangan.",
             "t13-bullet-3": "Menjembatani latar belakang akademis dengan aplikasi industri dengan berpartisipasi aktif dalam sesi yang dipimpin para ahli, memperluas pengetahuan tentang bagaimana pemetaan spasial dan instrumen geofisika mendukung aktivitas pertambangan modern.",
             "cert-title": "Lisensi, Sertifikasi & Publikasi",
+            "pub-journal-badge": "Jurnal Ilmiah · Penulis Kedua",
+            "pub-journal-title": "Pemodelan Kurva Kerentanan Gempa Berbasis Data Klaim Asuransi",
+            "pub-journal-meta": "Premium Insurance Business Journal Vol. 13 No. 2, Desember 2026 (STMA Trisakti; p-ISSN: 2086-8588, e-ISSN: 2746-3427)",
             "pub-badge": "Publikasi Buku Terbit",
             "pub-title": "Prediksi Lintasan dan Laju Pusaran Siklon Tropis",
             "pub-meta": "ISBN: 9789795304852 · Penerbit: Unhas Press (2023)",
@@ -131,14 +134,14 @@ document.addEventListener('DOMContentLoaded', () => {
             "about-edu-gpa": "GPA (IPK)",
             "about-highlights-cert": "Lisensi & Sertifikasi Relevan",
             "about-highlights-assistant": "Asisten Praktikum & Riset",
-            "about-highlights-book": "Buku Terbit (Co-Author)",
+            "about-highlights-book": "Publikasi (Jurnal & Buku)",
             "about-edu-tag": "Universitas",
             "skills-soft": "Soft Skills & Bahasa",
             "contact-title": "Kontak Hubung",
             "contact-subtitle-heading": "Ayo Terhubung!",
             "contact-subtitle": "Saya selalu terbuka untuk berdiskusi tentang peluang magang/kerja, proyek kolaboratif, atau sekadar bertukar pikiran mengenai geofisika dan industri energi.",
             "contact-info-title-location": "Lokasi",
-            "contact-info-address": "Jakarta, Indonesia",
+            "contact-info-address": "Jakarta & Makassar, Indonesia",
             "contact-info-title-email": "Email",
             "contact-info-title-phone": "Telepon / WA",
             "contact-form-title": "Kirim Pesan",
@@ -147,9 +150,15 @@ document.addEventListener('DOMContentLoaded', () => {
             "form-label-message": "Pesan Anda",
             "form-submit": "Kirim Pesan",
             "footer-copyright": "&copy; 2026 Ahmad Rianul Qauliah. All rights reserved.",
-            "footer-note": "Portofolio Geofisika & Analisis Spasial — Jakarta, Indonesia.",
+            "footer-note": "Portofolio Geofisika & Analisis Spasial · Jakarta & Makassar, Indonesia.",
+            "hero-meta-location": "Domisili",
             "nav-cv": "Lihat / Unduh CV",
             "hero-cta-cv": "Lihat / Unduh CV",
+            "hero-caption-focus": "Inversi Bawah Permukaan · Analisis Geospasial · Risk Engineering",
+            "seismo-pause": "Jeda",
+            "seismo-play": "Putar",
+            "featured-badge": "Proyek Unggulan",
+            "timeline-empty": "Tidak ada pengalaman pada kategori ini.",
             "cv-modal-title": "Curriculum Vitae",
             "cv-download": "Unduh PDF",
             "cv-open-tab": "Buka Tab Baru"
@@ -262,6 +271,9 @@ document.addEventListener('DOMContentLoaded', () => {
             "t13-bullet-2": "Deepened practical understanding of mining Feasibility Studies (FS) and geotechnical analysis, learning how subsurface exploration and geophysical data are applied in the mining sector.",
             "t13-bullet-3": "Bridged academic background with industry applications by actively participating in expert-led sessions, expanding knowledge on how spatial mapping and geophysical instruments support modern mining activities.",
             "cert-title": "Licenses, Certifications & Publications",
+            "pub-journal-badge": "Journal Article · Second Author",
+            "pub-journal-title": "Pemodelan Kurva Kerentanan Gempa Berbasis Data Klaim Asuransi",
+            "pub-journal-meta": "Premium Insurance Business Journal Vol. 13 No. 2, December 2026 (STMA Trisakti; p-ISSN: 2086-8588, e-ISSN: 2746-3427)",
             "pub-badge": "Published Book",
             "pub-title": "Prediksi Lintasan dan Laju Pusaran Siklon Tropis",
             "pub-meta": "ISBN: 9789795304852 · Publisher: Unhas Press (2023)",
@@ -281,14 +293,14 @@ document.addEventListener('DOMContentLoaded', () => {
             "about-edu-gpa": "GPA (IPK)",
             "about-highlights-cert": "Relevant Licenses & Certifications",
             "about-highlights-assistant": "Practicum & Research Assistant",
-            "about-highlights-book": "Published Book (Co-Author)",
+            "about-highlights-book": "Publications (Journal & Book)",
             "about-edu-tag": "University",
             "skills-soft": "Soft Skills & Languages",
             "contact-title": "Contact Me",
             "contact-subtitle-heading": "Let's Connect!",
             "contact-subtitle": "I am always open to discussing internship/employment opportunities, collaborative projects, or simply exchanging thoughts on geophysics and the energy industry.",
             "contact-info-title-location": "Location",
-            "contact-info-address": "Jakarta, Indonesia",
+            "contact-info-address": "Jakarta & Makassar, Indonesia",
             "contact-info-title-email": "Email",
             "contact-info-title-phone": "Phone / WA",
             "contact-form-title": "Send Message",
@@ -297,9 +309,15 @@ document.addEventListener('DOMContentLoaded', () => {
             "form-label-message": "Your Message",
             "form-submit": "Send Message",
             "footer-copyright": "&copy; 2026 Ahmad Rianul Qauliah. All rights reserved.",
-            "footer-note": "Geophysics & Spatial Analysis Portfolio — Jakarta, Indonesia.",
+            "footer-note": "Geophysics & Spatial Analysis Portfolio · Jakarta & Makassar, Indonesia.",
+            "hero-meta-location": "Location",
             "nav-cv": "View / Download CV",
             "hero-cta-cv": "View / Download CV",
+            "hero-caption-focus": "Subsurface Inversion · Geospatial Analysis · Risk Engineering",
+            "seismo-pause": "Pause",
+            "seismo-play": "Play",
+            "featured-badge": "Featured Project",
+            "timeline-empty": "No items in this category.",
             "cv-modal-title": "Curriculum Vitae",
             "cv-download": "Download PDF",
             "cv-open-tab": "Open in New Tab"
@@ -353,6 +371,13 @@ document.addEventListener('DOMContentLoaded', () => {
         localStorage.setItem('portfolio-lang', lang);
         document.documentElement.setAttribute('lang', lang);
         currentLang = lang;
+
+        // Keep seismogram pause button label synchronized with paused state
+        const seismoToggleEl = document.getElementById('seismo-toggle');
+        if (seismoToggleEl) {
+            const isPaused = seismoToggleEl.getAttribute('aria-pressed') === 'true';
+            seismoToggleEl.textContent = langData[lang][isPaused ? 'seismo-play' : 'seismo-pause'];
+        }
     };
     
     // Initial load
@@ -391,14 +416,14 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     };
 
-    const currentTheme = paramTheme || localStorage.getItem('portfolio-theme-v2') || 'light';
+    const currentTheme = paramTheme || localStorage.getItem('portfolio-theme-atlas') || 'light';
     applyTheme(currentTheme);
 
     if (themeToggleBtn) {
         themeToggleBtn.addEventListener('click', () => {
             const nextTheme = document.body.classList.contains('dark-theme') ? 'light' : 'dark';
             applyTheme(nextTheme);
-            localStorage.setItem('portfolio-theme-v2', nextTheme);
+            localStorage.setItem('portfolio-theme-atlas', nextTheme);
         });
     }
 
@@ -432,11 +457,13 @@ document.addEventListener('DOMContentLoaded', () => {
     const mobileLinks = document.querySelectorAll('.mobile-nav-link');
 
     const toggleMenu = () => {
-        mobileMenuBtn.classList.toggle('active');
-        mobileNavPanel.classList.toggle('open');
-        
+        const isOpen = !mobileNavPanel.classList.contains('open');
+        mobileMenuBtn.classList.toggle('active', isOpen);
+        mobileNavPanel.classList.toggle('open', isOpen);
+        mobileMenuBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+
         // Prevent body scrolling when menu is open
-        document.body.style.overflow = mobileNavPanel.classList.contains('open') ? 'hidden' : '';
+        document.body.style.overflow = isOpen ? 'hidden' : '';
     };
 
     mobileMenuBtn.addEventListener('click', toggleMenu);
@@ -449,9 +476,9 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 
-    // Close mobile menu when window is resized above mobile threshold
+    // Close mobile menu when window is resized above tablet/mobile nav threshold
     window.addEventListener('resize', () => {
-        if (window.innerWidth > 768 && mobileNavPanel.classList.contains('open')) {
+        if (window.innerWidth > 1024 && mobileNavPanel.classList.contains('open')) {
             toggleMenu();
         }
     });
@@ -495,28 +522,31 @@ document.addEventListener('DOMContentLoaded', () => {
     // ==========================================
     const filterButtons = document.querySelectorAll('.filter-btn');
     const timelineItems = document.querySelectorAll('.timeline-item');
+    const timelineEmpty = document.getElementById('timeline-empty');
 
     filterButtons.forEach(button => {
         button.addEventListener('click', () => {
-            // Remove active class from other buttons
-            filterButtons.forEach(btn => btn.classList.remove('active'));
+            filterButtons.forEach(btn => {
+                btn.classList.remove('active');
+                btn.setAttribute('aria-pressed', 'false');
+            });
             button.classList.add('active');
+            button.setAttribute('aria-pressed', 'true');
 
             const filterValue = button.getAttribute('data-filter');
+            let visibleCount = 0;
 
             timelineItems.forEach(item => {
                 const itemCategory = item.getAttribute('data-category');
-                
+
                 if (filterValue === 'all' || itemCategory === filterValue) {
-                    // Show item (restore CSS grid display)
+                    visibleCount++;
                     item.style.display = '';
-                    // Retrigger simple entrance animation
                     setTimeout(() => {
                         item.style.opacity = '1';
                         item.style.transform = 'translateY(0)';
                     }, 30);
                 } else {
-                    // Hide item
                     item.style.opacity = '0';
                     item.style.transform = 'translateY(6px)';
                     setTimeout(() => {
@@ -524,6 +554,10 @@ document.addEventListener('DOMContentLoaded', () => {
                     }, 250);
                 }
             });
+
+            if (timelineEmpty) {
+                timelineEmpty.hidden = visibleCount > 0;
+            }
         });
     });
 
@@ -533,7 +567,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const staggerGroups = [
         '.hero-content .animate-reveal',
         '.about-info, .about-education',
-        '.skills-category',
+        '.skills-col',
         '.timeline-item',
         '.publication-highlight',
         '.cert-card',
@@ -606,76 +640,62 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     // ==========================================
-    // 6C. SPOTLIGHT HOVER ON CARDS
-    // ==========================================
-    const spotlightCards = document.querySelectorAll('.surface-card, .cert-card');
-    spotlightCards.forEach(card => {
-        card.addEventListener('mousemove', (e) => {
-            const rect = card.getBoundingClientRect();
-            card.style.setProperty('--mx', `${e.clientX - rect.left}px`);
-            card.style.setProperty('--my', `${e.clientY - rect.top}px`);
-        });
-    });
-
-    // ==========================================
     // 6D. TOPOGRAPHIC CONTOUR PARALLAX (HERO)
     // ==========================================
     const heroSection = document.getElementById('hero');
     const topoSvg = document.querySelector('.topo-svg');
-    if (heroSection && topoSvg && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (heroSection && topoSvg && !prefersReducedMotion) {
         heroSection.addEventListener('mousemove', (e) => {
             const rect = heroSection.getBoundingClientRect();
             const nx = (e.clientX - rect.left) / rect.width - 0.5;
             const ny = (e.clientY - rect.top) / rect.height - 0.5;
-            topoSvg.style.transform = `translate3d(${nx * -18}px, ${ny * -14}px, 0)`;
+            topoSvg.style.transform = `translateX(calc(-50% + ${nx * -14}px)) translateY(${ny * -10}px)`;
         });
         heroSection.addEventListener('mouseleave', () => {
-            topoSvg.style.transform = 'translate3d(0, 0, 0)';
+            topoSvg.style.transform = 'translateX(-50%)';
         });
     }
 
     // ==========================================
-    // 6E. LIVE INTERACTIVE SEISMOGRAM STRIP
+    // 6E. LIVE INTERACTIVE SEISMOGRAM STRIP (WITH PAUSE CONTROL)
     // ==========================================
     const seismoCanvas = document.getElementById('hero-seismogram');
-    if (seismoCanvas && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const seismoToggleBtn = document.getElementById('seismo-toggle');
+    if (seismoCanvas) {
         const ctx = seismoCanvas.getContext('2d');
         let phase = 0;
         let focusX = 0.5;
         let energy = 0.35;
+        let seismoPaused = prefersReducedMotion;
+
+        const updateSeismoButton = () => {
+            if (!seismoToggleBtn) return;
+            seismoToggleBtn.setAttribute('aria-pressed', seismoPaused ? 'true' : 'false');
+            const key = seismoPaused ? 'seismo-play' : 'seismo-pause';
+            if (langData[currentLang] && langData[currentLang][key]) {
+                seismoToggleBtn.textContent = langData[currentLang][key];
+            }
+        };
 
         const resizeSeismo = () => {
             const rect = seismoCanvas.getBoundingClientRect();
             const dpr = Math.min(window.devicePixelRatio || 1, 2);
-            seismoCanvas.width = Math.max(240, Math.floor(rect.width * dpr));
+            seismoCanvas.width = Math.max(200, Math.floor(rect.width * dpr));
             seismoCanvas.height = Math.max(36, Math.floor(rect.height * dpr));
         };
 
-        resizeSeismo();
-        window.addEventListener('resize', resizeSeismo);
-
-        seismoCanvas.addEventListener('mousemove', (e) => {
-            const rect = seismoCanvas.getBoundingClientRect();
-            focusX = Math.max(0.05, Math.min(0.95, (e.clientX - rect.left) / rect.width));
-            energy = 1.0;
-        });
-
-        seismoCanvas.addEventListener('mouseleave', () => {
-            energy = 0.35;
-        });
-
-        const drawSeismo = () => {
+        const renderSeismoFrame = () => {
             const w = seismoCanvas.width;
             const h = seismoCanvas.height;
             const dpr = Math.min(window.devicePixelRatio || 1, 2);
             const styles = getComputedStyle(document.body);
             const accent = styles.getPropertyValue('--accent').trim() || '#1d4ed8';
-            const secondary = styles.getPropertyValue('--secondary').trim() || '#c2410c';
-            const border = styles.getPropertyValue('--border-color').trim() || '#dce3ee';
+            const secondary = styles.getPropertyValue('--secondary').trim() || '#b44318';
+            const border = styles.getPropertyValue('--border-hairline').trim() || '#e2e8f0';
 
             ctx.clearRect(0, 0, w, h);
 
-            // Baseline
             ctx.strokeStyle = border;
             ctx.lineWidth = 1;
             ctx.beginPath();
@@ -683,9 +703,8 @@ document.addEventListener('DOMContentLoaded', () => {
             ctx.lineTo(w, h / 2);
             ctx.stroke();
 
-            // Subtle secondary Cobalt harmonic trace
-            ctx.strokeStyle = accent;
-            ctx.globalAlpha = 0.32;
+            ctx.strokeStyle = secondary;
+            ctx.globalAlpha = 0.36;
             ctx.lineWidth = 1.2 * dpr;
             ctx.beginPath();
             for (let x = 0; x <= w; x += 3) {
@@ -698,8 +717,7 @@ document.addEventListener('DOMContentLoaded', () => {
             }
             ctx.stroke();
 
-            // Primary Copper P/S seismic trace
-            ctx.strokeStyle = secondary;
+            ctx.strokeStyle = accent;
             ctx.globalAlpha = 0.92;
             ctx.lineWidth = 1.75 * dpr;
             ctx.beginPath();
@@ -714,13 +732,51 @@ document.addEventListener('DOMContentLoaded', () => {
             }
             ctx.stroke();
             ctx.globalAlpha = 1;
-
-            phase += 0.095;
-            energy += (0.36 - energy) * 0.025;
-            requestAnimationFrame(drawSeismo);
         };
 
-        requestAnimationFrame(drawSeismo);
+        const tickSeismo = () => {
+            renderSeismoFrame();
+            if (!seismoPaused) {
+                phase += 0.085;
+                energy += (0.36 - energy) * 0.025;
+                requestAnimationFrame(tickSeismo);
+            }
+        };
+
+        resizeSeismo();
+        updateSeismoButton();
+        window.addEventListener('resize', () => {
+            resizeSeismo();
+            if (seismoPaused) renderSeismoFrame();
+        });
+
+        seismoCanvas.addEventListener('mousemove', (e) => {
+            const rect = seismoCanvas.getBoundingClientRect();
+            focusX = Math.max(0.05, Math.min(0.95, (e.clientX - rect.left) / rect.width));
+            energy = 1.0;
+            if (seismoPaused) renderSeismoFrame();
+        });
+
+        seismoCanvas.addEventListener('mouseleave', () => {
+            energy = 0.35;
+            if (seismoPaused) renderSeismoFrame();
+        });
+
+        if (seismoToggleBtn) {
+            seismoToggleBtn.addEventListener('click', () => {
+                seismoPaused = !seismoPaused;
+                updateSeismoButton();
+                if (!seismoPaused) {
+                    requestAnimationFrame(tickSeismo);
+                }
+            });
+        }
+
+        if (seismoPaused) {
+            renderSeismoFrame();
+        } else {
+            requestAnimationFrame(tickSeismo);
+        }
     }
 
     // ==========================================
@@ -806,37 +862,53 @@ document.addEventListener('DOMContentLoaded', () => {
     let currentImages = [];
     let currentCaptions = [];
     let currentIndex = 0;
+    let lastGalleryFocus = null;
+
+    const closeGalleryModal = () => {
+        if (!modal) return;
+        modal.classList.remove('show');
+        setTimeout(() => {
+            modal.style.display = 'none';
+        }, 250);
+        document.body.style.overflow = '';
+        if (lastGalleryFocus && typeof lastGalleryFocus.focus === 'function') {
+            lastGalleryFocus.focus();
+            lastGalleryFocus = null;
+        }
+    };
 
     if (modal && openGalleryBtns.length > 0) {
         openGalleryBtns.forEach(btn => {
             btn.addEventListener('click', () => {
                 const imagesStr = btn.getAttribute('data-images');
                 const captionsStr = btn.getAttribute('data-captions') || '';
-                
+
                 if (imagesStr) {
+                    lastGalleryFocus = document.activeElement;
                     currentImages = imagesStr.split(',').map(s => s.trim());
                     currentCaptions = captionsStr ? captionsStr.split(',').map(s => s.trim()) : [];
                     currentIndex = 0;
-                    
+
                     showImage(currentIndex);
                     modal.style.display = 'flex';
-                    setTimeout(() => modal.classList.add('show'), 10);
-                    document.body.style.overflow = 'hidden'; // prevent background scroll
+                    setTimeout(() => {
+                        modal.classList.add('show');
+                        if (closeModal) closeModal.focus();
+                    }, 10);
+                    document.body.style.overflow = 'hidden';
                 }
             });
         });
 
         const showImage = (index) => {
             modalImg.src = currentImages[index];
-            
-            // Set caption
+
             if (currentCaptions[index]) {
                 modalCaption.textContent = currentCaptions[index];
             } else {
                 modalCaption.textContent = `Foto ${index + 1} dari ${currentImages.length}`;
             }
 
-            // Hide/show navigation buttons based on image count
             if (currentImages.length <= 1) {
                 prevBtn.style.display = 'none';
                 nextBtn.style.display = 'none';
@@ -859,44 +931,25 @@ document.addEventListener('DOMContentLoaded', () => {
             e.stopPropagation();
             navigateImage('prev');
         });
-        
+
         nextBtn.addEventListener('click', (e) => {
             e.stopPropagation();
             navigateImage('next');
         });
 
-        // Close modal when Close Button is clicked
-        closeModal.addEventListener('click', () => {
-            modal.classList.remove('show');
-            setTimeout(() => {
-                modal.style.display = 'none';
-            }, 300);
-            document.body.style.overflow = '';
-        });
+        closeModal.addEventListener('click', closeGalleryModal);
 
-        // Close modal when clicking outside the content
         modal.addEventListener('click', (e) => {
             if (e.target === modal || e.target.classList.contains('modal-content')) {
-                modal.classList.remove('show');
-                setTimeout(() => {
-                    modal.style.display = 'none';
-                }, 300);
-                document.body.style.overflow = '';
+                closeGalleryModal();
             }
         });
 
-        // Keyboard navigation
         document.addEventListener('keydown', (e) => {
             if (modal.classList.contains('show')) {
                 if (e.key === 'ArrowRight') navigateImage('next');
                 if (e.key === 'ArrowLeft') navigateImage('prev');
-                if (e.key === 'Escape') {
-                    modal.classList.remove('show');
-                    setTimeout(() => {
-                        modal.style.display = 'none';
-                    }, 300);
-                    document.body.style.overflow = '';
-                }
+                if (e.key === 'Escape') closeGalleryModal();
             }
         });
     }
@@ -908,6 +961,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const cvIframe = document.getElementById('cv-iframe');
     const closeCvBtn = document.getElementById('close-cv-modal');
     const openCvBtns = document.querySelectorAll('.open-cv-modal-btn');
+    let lastCvFocus = null;
 
     const closeCvModal = () => {
         if (!cvModal) return;
@@ -916,6 +970,10 @@ document.addEventListener('DOMContentLoaded', () => {
             cvModal.style.display = 'none';
         }, 250);
         document.body.style.overflow = '';
+        if (lastCvFocus && typeof lastCvFocus.focus === 'function') {
+            lastCvFocus.focus();
+            lastCvFocus = null;
+        }
     };
 
     if (cvModal && openCvBtns.length > 0) {
@@ -924,11 +982,15 @@ document.addEventListener('DOMContentLoaded', () => {
                 if (mobileNavPanel && mobileNavPanel.classList.contains('open')) {
                     toggleMenu();
                 }
+                lastCvFocus = document.activeElement;
                 if (cvIframe && !cvIframe.getAttribute('src')) {
                     cvIframe.src = cvIframe.getAttribute('data-src');
                 }
                 cvModal.style.display = 'flex';
-                setTimeout(() => cvModal.classList.add('show'), 10);
+                setTimeout(() => {
+                    cvModal.classList.add('show');
+                    if (closeCvBtn) closeCvBtn.focus();
+                }, 10);
                 document.body.style.overflow = 'hidden';
             });
         });
@@ -992,12 +1054,12 @@ document.addEventListener('DOMContentLoaded', () => {
         localStorage.setItem('gc-ignore-owner', '1');
         localStorage.setItem('skipgc', 't');
         cleanOwnerParamFromUrl();
-        showOwnerNotice('Owner mode active — visits from this browser will not be counted.');
+        showOwnerNotice('Owner mode active: visits from this browser will not be counted.');
     } else if (paramOwner === '0' || paramOwner === 'false') {
         localStorage.removeItem('gc-ignore-owner');
         localStorage.removeItem('skipgc');
         cleanOwnerParamFromUrl();
-        showOwnerNotice('Owner mode disabled — analytics tracking enabled on this browser.');
+        showOwnerNotice('Owner mode disabled: analytics tracking enabled on this browser.');
     }
 
     const isLocalEnv = window.location.protocol === 'file:'
