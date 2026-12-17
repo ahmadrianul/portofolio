@@ -5,6 +5,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // ==========================================
     const langData = {
         id: {
+            "brand-sub": "Portofolio",
             "nav-home": "Home",
             "nav-about": "Tentang",
             "nav-skills": "Keahlian",
@@ -22,8 +23,8 @@ document.addEventListener('DOMContentLoaded', () => {
             "visual-data": "Data Geofisika, Geologi & Spatial",
             "about-title": "Tentang Saya",
             "about-profile": "Profil",
-            "about-profile-desc-1": "Profesional Geofisika dengan dedikasi tinggi pada eksplorasi bawah permukaan dan analisis risiko mitigasi. Memiliki keahlian teknis dalam mengoperasikan beberapa instrumen geofisika seperti mikrotremor, Ground Penetrating Radar (GPR), dan seismik, serta berpengalaman dalam melakukan interpretasi data bawah permukaan untuk berbagai proyek.",
-            "about-profile-desc-2": "Selain keahlian instrumen geofisika, memiliki pengalaman lapangan sebagai asisten lapangan, bertanggung jawab atas akuisisi data spasial dari Total Station dan Drone untuk pemetaan. Saat ini secara aktif mencari peluang profesional di industri tambang, energi, maupun mitigasi bencana yang menantang kemampuan dan pengalaman yang lebih luas.",
+            "about-profile-desc-1": "Lulusan Geofisika Universitas Hasanuddin dengan pengalaman di bidang risk engineering, eksplorasi geofisika, dan pemetaan spasial. Kegiatan yang pernah saya tangani mencakup magang Risk Engineering di PT Asuransi Jasa Indonesia (site survey dan desk survey aset industri, serta penyusunan Risk Management Partnership Report dan Desk Survey Report untuk klien korporasi seperti MIND ID, SKK Migas, dan PERURI), pemantauan dan picking data seismik di BBMKG Wilayah IV Makassar, akuisisi data mikrotremor (SPAC/HVSR) dan GPR, serta asistensi lapangan survei topografi dan fotogrametri drone.",
+            "about-profile-desc-2": "Fokus keahlian utama saya meliputi identifikasi bahaya dan penilaian risiko (risk assessment), analisis data spasial berbasis GIS (QGIS dan ArcGIS), pengolahan serta interpretasi data bawah permukaan (Python, ObsPy, Geopsy, Interactive Petrophysics), hingga pengolahan data analitik dan penyusunan dashboard operasional menggunakan Microsoft Excel dan Python. Ke depan, saya berharap dapat berkontribusi secara profesional di industri risk engineering, pertambangan (mining), geofisika, maupun geosains untuk mengubah data lapangan dan analisis risiko menjadi keputusan teknis yang akurat.",
             "about-character": "Karakter Kerja",
             "about-education": "Pendidikan",
             "about-edu-degree": "Sarjana Geofisika | GPA: 3,75",
@@ -138,7 +139,7 @@ document.addEventListener('DOMContentLoaded', () => {
             "skills-soft": "Soft Skills & Bahasa",
             "contact-title": "Kontak Hubung",
             "contact-subtitle-heading": "Ayo Terhubung!",
-            "contact-subtitle": "Saya selalu terbuka untuk berdiskusi tentang peluang magang/kerja, proyek kolaboratif, atau sekadar bertukar pikiran mengenai geofisika dan industri energi.",
+            "contact-subtitle": "Saya selalu terbuka untuk berdiskusi mengenai peluang kerja dan kolaborasi proyek, atau bertukar pikiran seputar risk engineering, pertambangan, geofisika, dan geosains.",
             "contact-info-title-location": "Lokasi",
             "contact-info-address": "Jakarta & Makassar, Indonesia",
             "contact-info-title-email": "Email",
@@ -149,13 +150,12 @@ document.addEventListener('DOMContentLoaded', () => {
             "form-label-message": "Pesan Anda",
             "form-submit": "Kirim Pesan",
             "footer-copyright": "&copy; 2026 Ahmad Rianul Qauliah. All rights reserved.",
-            "footer-note": "Portofolio Geofisika & Analisis Spasial · Jakarta & Makassar, Indonesia.",
+            "footer-note": "Dihosting dengan cinta menggunakan GitHub Page",
             "hero-meta-location": "Domisili",
             "nav-cv": "Lihat / Unduh CV",
             "hero-cta-cv": "Lihat / Unduh CV",
             "hero-caption-focus": "Inversi Bawah Permukaan · Analisis Geospasial · Risk Engineering",
-            "seismo-pause": "Jeda",
-            "seismo-play": "Putar",
+            "exp-skills-label": "Key Skills & Tools:",
             "featured-badge": "Proyek Unggulan",
             "timeline-empty": "Tidak ada pengalaman pada kategori ini.",
             "cv-modal-title": "Curriculum Vitae",
@@ -163,6 +163,7 @@ document.addEventListener('DOMContentLoaded', () => {
             "cv-open-tab": "Buka Tab Baru"
         },
         en: {
+            "brand-sub": "Portfolio",
             "nav-home": "Home",
             "nav-about": "About",
             "nav-skills": "Skills",
@@ -180,8 +181,8 @@ document.addEventListener('DOMContentLoaded', () => {
             "visual-data": "Geophysical, Geological & Spatial Data",
             "about-title": "About Me",
             "about-profile": "Profile",
-            "about-profile-desc-1": "A dedicated Geophysicist focused on subsurface exploration and natural hazard mitigation. Proficient in operating geophysical instruments such as microtremors, Ground Penetrating Radar (GPR), and seismics, with experience performing subsurface data interpretation across diverse projects.",
-            "about-profile-desc-2": "In addition to geophysical instrument expertise, possesses field experience as a field assistant, responsible for spatial data acquisition from Total Station and Drones for mapping. Currently seeking professional opportunities in the mining, energy, and disaster mitigation industries that challenge abilities and broader experience.",
+            "about-profile-desc-1": "Geophysics graduate from Universitas Hasanuddin with practical experience across risk engineering, geophysical exploration, and spatial mapping. My background covers a Risk Engineering internship at PT Asuransi Jasa Indonesia (industrial site and desk surveys, plus Risk Management Partnership Reports and Desk Survey Reports for corporate clients such as MIND ID, SKK Migas, and PERURI), real-time seismic monitoring and phase picking at BBMKG Region IV Makassar, microtremor (SPAC/HVSR) and GPR field acquisition, and field assistance for topographic and drone photogrammetry surveys.",
+            "about-profile-desc-2": "My core focus skills center on hazard identification and risk assessment, GIS spatial analysis (QGIS and ArcGIS), subsurface data acquisition and interpretation (Python, ObsPy, Geopsy, Interactive Petrophysics), as well as analytical reporting and operational dashboards using Microsoft Excel and Python. Moving forward, I hope to contribute professionally in the risk engineering, mining, geophysics, or geoscience industries by turning field data and risk analysis into practical technical decisions.",
             "about-character": "Work Character",
             "about-education": "Education",
             "about-edu-degree": "Bachelor of Geophysics | GPA: 3.75",
@@ -296,7 +297,7 @@ document.addEventListener('DOMContentLoaded', () => {
             "skills-soft": "Soft Skills & Languages",
             "contact-title": "Contact Me",
             "contact-subtitle-heading": "Let's Connect!",
-            "contact-subtitle": "I am always open to discussing internship/employment opportunities, collaborative projects, or simply exchanging thoughts on geophysics and the energy industry.",
+            "contact-subtitle": "I am always open to discussing employment opportunities, collaborative projects, or exchanging ideas around risk engineering, mining, geophysics, and geoscience.",
             "contact-info-title-location": "Location",
             "contact-info-address": "Jakarta & Makassar, Indonesia",
             "contact-info-title-email": "Email",
@@ -307,13 +308,12 @@ document.addEventListener('DOMContentLoaded', () => {
             "form-label-message": "Your Message",
             "form-submit": "Send Message",
             "footer-copyright": "&copy; 2026 Ahmad Rianul Qauliah. All rights reserved.",
-            "footer-note": "Geophysics & Spatial Analysis Portfolio · Jakarta & Makassar, Indonesia.",
+            "footer-note": "Hosted with love using GitHub Pages",
             "hero-meta-location": "Location",
             "nav-cv": "View / Download CV",
             "hero-cta-cv": "View / Download CV",
             "hero-caption-focus": "Subsurface Inversion · Geospatial Analysis · Risk Engineering",
-            "seismo-pause": "Pause",
-            "seismo-play": "Play",
+            "exp-skills-label": "Key Skills & Tools:",
             "featured-badge": "Featured Project",
             "timeline-empty": "No items in this category.",
             "cv-modal-title": "Curriculum Vitae",
@@ -369,13 +369,6 @@ document.addEventListener('DOMContentLoaded', () => {
         localStorage.setItem('portfolio-lang', lang);
         document.documentElement.setAttribute('lang', lang);
         currentLang = lang;
-
-        // Keep seismogram pause button label synchronized with paused state
-        const seismoToggleEl = document.getElementById('seismo-toggle');
-        if (seismoToggleEl) {
-            const isPaused = seismoToggleEl.getAttribute('aria-pressed') === 'true';
-            seismoToggleEl.textContent = langData[lang][isPaused ? 'seismo-play' : 'seismo-pause'];
-        }
     };
     
     // Initial load
@@ -653,128 +646,6 @@ document.addEventListener('DOMContentLoaded', () => {
         heroSection.addEventListener('mouseleave', () => {
             topoSvg.style.transform = 'translateX(-50%)';
         });
-    }
-
-    // ==========================================
-    // 6E. LIVE INTERACTIVE SEISMOGRAM STRIP (WITH PAUSE CONTROL)
-    // ==========================================
-    const seismoCanvas = document.getElementById('hero-seismogram');
-    const seismoToggleBtn = document.getElementById('seismo-toggle');
-    if (seismoCanvas) {
-        const ctx = seismoCanvas.getContext('2d');
-        let phase = 0;
-        let focusX = 0.5;
-        let energy = 0.35;
-        let seismoPaused = prefersReducedMotion;
-
-        const updateSeismoButton = () => {
-            if (!seismoToggleBtn) return;
-            seismoToggleBtn.setAttribute('aria-pressed', seismoPaused ? 'true' : 'false');
-            const key = seismoPaused ? 'seismo-play' : 'seismo-pause';
-            if (langData[currentLang] && langData[currentLang][key]) {
-                seismoToggleBtn.textContent = langData[currentLang][key];
-            }
-        };
-
-        const resizeSeismo = () => {
-            const rect = seismoCanvas.getBoundingClientRect();
-            const dpr = Math.min(window.devicePixelRatio || 1, 2);
-            seismoCanvas.width = Math.max(200, Math.floor(rect.width * dpr));
-            seismoCanvas.height = Math.max(36, Math.floor(rect.height * dpr));
-        };
-
-        const renderSeismoFrame = () => {
-            const w = seismoCanvas.width;
-            const h = seismoCanvas.height;
-            const dpr = Math.min(window.devicePixelRatio || 1, 2);
-            const styles = getComputedStyle(document.body);
-            const accent = styles.getPropertyValue('--accent').trim() || '#1d4ed8';
-            const secondary = styles.getPropertyValue('--secondary').trim() || '#b44318';
-            const border = styles.getPropertyValue('--border-hairline').trim() || '#e2e8f0';
-
-            ctx.clearRect(0, 0, w, h);
-
-            ctx.strokeStyle = border;
-            ctx.lineWidth = 1;
-            ctx.beginPath();
-            ctx.moveTo(0, h / 2);
-            ctx.lineTo(w, h / 2);
-            ctx.stroke();
-
-            ctx.strokeStyle = secondary;
-            ctx.globalAlpha = 0.36;
-            ctx.lineWidth = 1.2 * dpr;
-            ctx.beginPath();
-            for (let x = 0; x <= w; x += 3) {
-                const t = x / w;
-                const env = Math.exp(-Math.pow((t - focusX) * 5.2, 2));
-                const amp = (h * 0.28) * (0.12 + env * energy * 0.7);
-                const y = h / 2 + Math.sin(x * 0.045 - phase * 0.8) * Math.cos(x * 0.018 + phase * 0.3) * amp;
-                if (x === 0) ctx.moveTo(x, y);
-                else ctx.lineTo(x, y);
-            }
-            ctx.stroke();
-
-            ctx.strokeStyle = accent;
-            ctx.globalAlpha = 0.92;
-            ctx.lineWidth = 1.75 * dpr;
-            ctx.beginPath();
-            for (let x = 0; x <= w; x += 2) {
-                const t = x / w;
-                const packet1 = Math.exp(-Math.pow((t - focusX) * 6.5, 2));
-                const packet2 = 0.55 * Math.exp(-Math.pow((t - ((focusX + 0.35) % 1)) * 8.0, 2));
-                const amp = (h * 0.42) * (0.1 + (packet1 + packet2) * energy);
-                const y = h / 2 + Math.sin(x * 0.085 - phase) * Math.cos(x * 0.022 + phase * 0.45) * amp;
-                if (x === 0) ctx.moveTo(x, y);
-                else ctx.lineTo(x, y);
-            }
-            ctx.stroke();
-            ctx.globalAlpha = 1;
-        };
-
-        const tickSeismo = () => {
-            renderSeismoFrame();
-            if (!seismoPaused) {
-                phase += 0.085;
-                energy += (0.36 - energy) * 0.025;
-                requestAnimationFrame(tickSeismo);
-            }
-        };
-
-        resizeSeismo();
-        updateSeismoButton();
-        window.addEventListener('resize', () => {
-            resizeSeismo();
-            if (seismoPaused) renderSeismoFrame();
-        });
-
-        seismoCanvas.addEventListener('mousemove', (e) => {
-            const rect = seismoCanvas.getBoundingClientRect();
-            focusX = Math.max(0.05, Math.min(0.95, (e.clientX - rect.left) / rect.width));
-            energy = 1.0;
-            if (seismoPaused) renderSeismoFrame();
-        });
-
-        seismoCanvas.addEventListener('mouseleave', () => {
-            energy = 0.35;
-            if (seismoPaused) renderSeismoFrame();
-        });
-
-        if (seismoToggleBtn) {
-            seismoToggleBtn.addEventListener('click', () => {
-                seismoPaused = !seismoPaused;
-                updateSeismoButton();
-                if (!seismoPaused) {
-                    requestAnimationFrame(tickSeismo);
-                }
-            });
-        }
-
-        if (seismoPaused) {
-            renderSeismoFrame();
-        } else {
-            requestAnimationFrame(tickSeismo);
-        }
     }
 
     // ==========================================
