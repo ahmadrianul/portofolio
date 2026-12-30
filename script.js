@@ -115,6 +115,7 @@ document.addEventListener('DOMContentLoaded', () => {
             "pub-journal-badge": "Jurnal Ilmiah · Penulis Kedua",
             "pub-journal-title": "Pemodelan Kurva Kerentanan Gempa Berbasis Data Klaim Asuransi",
             "pub-journal-meta": "Premium Insurance Business Journal Vol. 13 No. 2, Desember 2026 (STMA Trisakti; p-ISSN: 2086-8588, e-ISSN: 2746-3427)",
+            "pub-journal-link": "Akses / Baca Jurnal",
             "pub-badge": "Publikasi Buku Terbit",
             "pub-title": "Prediksi Lintasan dan Laju Pusaran Siklon Tropis",
             "pub-meta": "ISBN: 9789795304852 · Penerbit: Unhas Press (2023)",
@@ -273,6 +274,7 @@ document.addEventListener('DOMContentLoaded', () => {
             "pub-journal-badge": "Journal Article · Second Author",
             "pub-journal-title": "Pemodelan Kurva Kerentanan Gempa Berbasis Data Klaim Asuransi",
             "pub-journal-meta": "Premium Insurance Business Journal Vol. 13 No. 2, December 2026 (STMA Trisakti; p-ISSN: 2086-8588, e-ISSN: 2746-3427)",
+            "pub-journal-link": "Access / Read Journal",
             "pub-badge": "Published Book",
             "pub-title": "Prediksi Lintasan dan Laju Pusaran Siklon Tropis",
             "pub-meta": "ISBN: 9789795304852 · Publisher: Unhas Press (2023)",
@@ -961,6 +963,7 @@ document.addEventListener('DOMContentLoaded', () => {
         { selector: 'a.social-btn.github', path: 'event/click-github', title: 'Clicked GitHub' },
         { selector: 'a.social-btn.whatsapp', path: 'event/click-whatsapp', title: 'Clicked WhatsApp' },
         { selector: 'a[href*="spac-arq.streamlit.app"]', path: 'event/click-spac-app', title: 'Clicked SPAC-ARQ App' },
+        { selector: 'a[href*="ejournal.stma-trisakti.ac.id"]', path: 'event/click-journal', title: 'Clicked Journal Article' },
         { selector: 'a[href*="drive.google.com"]', path: 'event/click-book', title: 'Clicked Published Book' }
     ];
 
